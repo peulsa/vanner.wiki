@@ -1,1 +1,0 @@
-# Bienvenido a la documentación de nuestro proyecto.
