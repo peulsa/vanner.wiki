@@ -1,4 +1,4 @@
-Avance de Desarrollo - Menú de Inicio y Registro (Backend- F.C)
+## Avance de Desarrollo - Menú de Inicio y Registro (Backend- F.C)
 Fecha: 09/10/2024
 
 En esta etapa del desarrollo backend del proyecto, se implementó la lógica para la pantalla de inicio, que actúa como un menú principal. Esta pantalla ofrece dos opciones esenciales: "Inicio de Sesión" y "Registro".
@@ -9,7 +9,7 @@ El diseño de la interfaz y los colores actuales son temporales y se mantendrán
 
 -----------------------------------------------
 
-Avance de Desarrollo - Perfiles de Usuarios y Empleadores (Frontend - F.Z)
+## Avance de Desarrollo - Perfiles de Usuarios y Empleadores (Frontend - F.Z)
 Fecha: 13/10/2024
 
 Esta semana se avanzó en la definición de las visuales para los perfiles de usuarios y empleadores. El enfoque estuvo en la estructura de las pantallas, priorizando la disposición de los elementos clave que formarán parte de cada perfil. Aunque este avance marca un buen progreso para esta semana, aún queda trabajo por hacer en términos de ajustes visuales y estilización.
@@ -18,7 +18,7 @@ El siguiente paso será agregar una paleta de colores más atractiva, efectos vi
 
 -----------------------------------------------
 
-Avance de Desarrollo - Perfiles y Navegación (Frontend - F.Z)
+## Avance de Desarrollo - Perfiles y Navegación (Frontend - F.Z)
 Fecha: 16/10/2024
 
 En esta fase, se completó la implementación inicial de los perfiles tanto para trabajadores como para empleadores. El enfoque fue crear una estructura sencilla, lo suficientemente flexible para recibir datos desde la base de datos y rellenar los espacios correspondientes. Aunque el diseño no es complejo, el esqueleto de los perfiles está listo para futuras integraciones.
@@ -27,7 +27,7 @@ El próximo paso será ajustar los formularios, asegurando que se alineen correc
 
 -----------------------------------------------
 
-Próximo Avance de Desarrollo - Integración de Firebase (Backend- F.C)
+## Avance de Desarrollo - Integración de Firebase (Backend- F.C)
 Fecha: 17/10/2024
 
 El siguiente hito en el desarrollo del backend consiste en la integración de Firebase dentro del proyecto. Con esta implementación, se habilitarán funcionalidades clave como la autenticación segura de usuarios, la sincronización de datos en tiempo real y el almacenamiento en la nube. Esto proporcionará una infraestructura más robusta y escalable para la gestión de datos, optimizando el rendimiento y la capacidad de expansión del sistema a medida que crece la aplicación y todavía se está trabajando para implementarlo.
@@ -40,7 +40,7 @@ Algunos avances que se hicieron se pueden ver acá
 
 -----------------------------------------------
 
-Avance de Desarrollo - Reunión General y Resolución de Problemas (Todos los miembros del equipo)
+## Avance de Desarrollo - Reunión General y Resolución de Problemas (Todos los miembros del equipo)
 Fecha: 19/10/2024
 
 Hoy se llevó a cabo una reunión general con todos los integrantes del equipo para abordar algunos problemas identificados durante el inicio de la aplicación. Durante la sesión, se revisó el progreso del código tras la implementación de Firebase, y se realizaron pruebas exhaustivas para asegurar la funcionalidad del sistema.
@@ -49,7 +49,7 @@ Entre los ajustes realizados, se logró corregir el botón de registro como trab
 
 -----------------------------------------------
 
-Avance de Desarrollo - Registro, Login y Navegación (Frontend - F.Z)
+## Avance de Desarrollo - Registro, Login y Navegación (Frontend - F.Z)
 Fecha: 20/10/2024
 
 El avance de hoy se centró en varios aspectos del frontend. En primer lugar, se continuó trabajando en el registro de trabajadores, donde ya se ha creado un esqueleto básico. Este esqueleto incluye un efecto visual que cambia el color de las letras al hacer clic en las cajas de texto, y aunque es provisional, se espera mejorarlo en futuras versiones. Además, se ha implementado la sección donde el trabajador rellena su información personal, que se guardará y luego se mostrará en su perfil. Próximamente, se agregará un botón que permitirá al usuario subir su foto de perfil, junto con otras mejoras visuales, como el cambio de fondo.
