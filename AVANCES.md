@@ -1,5 +1,7 @@
-## Menú de Inicio y Registro (Backend- F.C)
-Fecha: 09/10/2024
+# Fecha: 09/10/2024
+## VERSIÓN 1.1
+
+### Menú de Inicio y Registro (Backend- F.C)
 
 En esta etapa del desarrollo backend del proyecto, se implementó la lógica para la pantalla de inicio, que actúa como un menú principal. Esta pantalla ofrece dos opciones esenciales: "Inicio de Sesión" y "Registro".
 
@@ -8,27 +10,30 @@ Dentro de la funcionalidad de registro, se gestionó la diferenciación entre do
 El diseño de la interfaz y los colores actuales son temporales y se mantendrán sujetos a revisión en futuras versiones, conforme se avance en el desarrollo general del proyecto.
 
 -----------------------------------------------
+# Fecha: 13/10/2024
+## VERSIÓN 1.2
 
-## Perfiles de Usuarios y Empleadores (Frontend - F.Z)
-Fecha: 13/10/2024
+### Perfiles de Usuarios y Empleadores (Frontend - F.Z)
 
 Esta semana se avanzó en la definición de las visuales para los perfiles de usuarios y empleadores. El enfoque estuvo en la estructura de las pantallas, priorizando la disposición de los elementos clave que formarán parte de cada perfil. Aunque este avance marca un buen progreso para esta semana, aún queda trabajo por hacer en términos de ajustes visuales y estilización.
 
 El siguiente paso será agregar una paleta de colores más atractiva, efectos visuales y otros elementos que mejoren la experiencia de usuario. El objetivo es finalizar la estructura básica hoy para luego concentrarse en los detalles de diseño más refinados en las próximas versiones.
 
 -----------------------------------------------
+# Fecha: 16/10/2024
+## VERSIÓN 1.3
 
-## Perfiles y Navegación (Frontend - F.Z)
-Fecha: 16/10/2024
+### Perfiles y Navegación (Frontend - F.Z)
 
 En esta fase, se completó la implementación inicial de los perfiles tanto para trabajadores como para empleadores. El enfoque fue crear una estructura sencilla, lo suficientemente flexible para recibir datos desde la base de datos y rellenar los espacios correspondientes. Aunque el diseño no es complejo, el esqueleto de los perfiles está listo para futuras integraciones.
 
 El próximo paso será ajustar los formularios, asegurando que se alineen correctamente con la información de los perfiles. Además, se planifica la implementación de una barra de navegación, que permitirá acceder fácilmente a las diferentes opciones que se irán incorporando al sistema.
 
 -----------------------------------------------
+# Fecha: 17/10/2024
+## VERSIÓN 1.4
 
-## Integración de Firebase (Backend- F.C)
-Fecha: 17/10/2024
+### Integración de Firebase (Backend- F.C)
 
 El siguiente hito en el desarrollo del backend consiste en la integración de Firebase dentro del proyecto. Con esta implementación, se habilitarán funcionalidades clave como la autenticación segura de usuarios, la sincronización de datos en tiempo real y el almacenamiento en la nube. Esto proporcionará una infraestructura más robusta y escalable para la gestión de datos, optimizando el rendimiento y la capacidad de expansión del sistema a medida que crece la aplicación y todavía se está trabajando para implementarlo.
 
@@ -39,18 +44,19 @@ Algunos avances que se hicieron se pueden ver acá
 ![activityUserProfile](https://github.com/user-attachments/assets/b224fdd4-4e25-49e4-b5be-50fe51e248f1)
 
 -----------------------------------------------
+# Fecha: 19/10/2024
+### Reunión General y Resolución de Problemas (Todos los miembros del equipo)
 
-## Reunión General y Resolución de Problemas (Todos los miembros del equipo)
-Fecha: 19/10/2024
 
 Hoy se llevó a cabo una reunión general con todos los integrantes del equipo para abordar algunos problemas identificados durante el inicio de la aplicación. Durante la sesión, se revisó el progreso del código tras la implementación de Firebase, y se realizaron pruebas exhaustivas para asegurar la funcionalidad del sistema.
 
 Entre los ajustes realizados, se logró corregir el botón de registro como trabajador, además de mejorar la vista que diferencia el registro de empleador del registro de trabajador. Si bien se avanzó en la integración de Firebase, esta implementación aún no ha sido completada, por lo que se continuará trabajando en ella en los próximos días.
 
 -----------------------------------------------
+# Fecha: 20/10/2024
+## VERSIÓN 1.5
 
-## Registro, Login y Navegación (Frontend - F.Z)
-Fecha: 20/10/2024
+### Registro, Login y Navegación (Frontend - F.Z)
 
 El avance de hoy se centró en varios aspectos del frontend. En primer lugar, se continuó trabajando en el registro de trabajadores, donde ya se ha creado un esqueleto básico. Este esqueleto incluye un efecto visual que cambia el color de las letras al hacer clic en las cajas de texto, y aunque es provisional, se espera mejorarlo en futuras versiones. Además, se ha implementado la sección donde el trabajador rellena su información personal, que se guardará y luego se mostrará en su perfil. Próximamente, se agregará un botón que permitirá al usuario subir su foto de perfil, junto con otras mejoras visuales, como el cambio de fondo.
 
@@ -63,10 +69,10 @@ Adicionalmente, se está trabajando en la sección de login y registro del inici
 ![fe3dc041-4043-42db-9225-82866dc8861e](https://github.com/user-attachments/assets/f9287117-7dff-4359-b8d9-6328182a4e1f)
 
 -----------------------------------------------
+# Fecha: 21/10/2024
+## Versión: 1.5
 
-Colaboración del Líder del Proyecto - J.O
-Fecha: 21/10/2024
-Rol: Líder del Proyecto
+### Colaboración del Líder del Proyecto - J.O
 
 Durante el día 21/10/2024, el líder del proyecto, J.O, estableció las prioridades para esta semana, las cuales se centran en completar varias funcionalidades clave. Se indicó que el Login con Firebase debe estar totalmente implementado y operativo. Además, se espera que al menos un perfil de usuario ya sea visible con los datos correctamente cargados.
 
@@ -74,26 +80,27 @@ También se requiere la creación de un apartado de administrador, donde el admi
 
 
 
-
-Captura y Análisis (QA Tester - J.V)
-Fecha: 21/10/2024
+### Captura y Análisis (QA Tester - J.V)
 
 En el avance de hoy, se realizó un análisis exhaustivo de las capas del programa. Se tomaron capturas de pantalla de cada una de las capas para documentar visualmente el estado actual del sistema. Posteriormente, se elaboró un informe enfocado tanto en la estética como en las funcionalidades del programa, con el objetivo de realizar un análisis más detallado y cercano en futuras pruebas de calidad.
 
 El informe, junto con las capturas de pantalla, se adjuntó en un archivo RAR para facilitar su consulta y uso durante los próximos ciclos de testing.
 
---------------------------------------------------------
+Los datos del informe se encuentran en el partado de QA TESTER --> https://github.com/peulsa/vanner/wiki/QA-TESTER
 
-Interfaz de Usuario (Frontend - F.Z )
-Fecha: 22/10/2024
+--------------------------------------------------------
+# Fecha: 22/10/2024
+## VERSIÓN 1.6
+
+### Interfaz de Usuario (Frontend - F.Z )
 
 Hoy se realizaron mejoras significativas en la interfaz de usuario de la aplicación. El fondo de la aplicación fue cambiado a un color gris oscuro para ofrecer una estética más moderna y agradable. Además, se ajustó el color de las letras para asegurar mejor legibilidad y se añadieron tres opciones en el botón de registro: una para persona, otra para empresa y una tercera para administrador.
 
 Como próximo paso, se agregará una opción de registro específica para administradores en la parte de registro, y se trabajará en la creación de tres perfiles diferenciados: uno para persona, uno para empresa, y uno para administrador.
 
+## VERSIÓN 1.7
 
-Validación (Backend - F.C )
-Fecha: 22/10/2024
+### Validación (Backend - F.C )
 
 En el avance de hoy, la interfaz de usuario para persona ya está completamente funcional. Actualmente, se está trabajando en la reparación de las interfaces correspondientes a los perfiles de administrador y empresa.
 
