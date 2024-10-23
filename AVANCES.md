@@ -62,4 +62,44 @@ Adicionalmente, se está trabajando en la sección de login y registro del inici
 
 ![fe3dc041-4043-42db-9225-82866dc8861e](https://github.com/user-attachments/assets/f9287117-7dff-4359-b8d9-6328182a4e1f)
 
+-----------------------------------------------
+
+Colaboración del Líder del Proyecto - J.O
+Fecha: 21/10/2024
+Rol: Líder del Proyecto
+
+Durante el día 21/10/2024, el líder del proyecto, J.O, estableció las prioridades para esta semana, las cuales se centran en completar varias funcionalidades clave. Se indicó que el Login con Firebase debe estar totalmente implementado y operativo. Además, se espera que al menos un perfil de usuario ya sea visible con los datos correctamente cargados.
+
+También se requiere la creación de un apartado de administrador, donde el administrador tenga la capacidad de eliminar, crear y modificar perfiles de usuarios. Estas funciones son esenciales para la gestión interna y deben estar operativas antes del próximo avance.
+
+
+
+
+Captura y Análisis (QA Tester - J.V)
+Fecha: 21/10/2024
+
+En el avance de hoy, se realizó un análisis exhaustivo de las capas del programa. Se tomaron capturas de pantalla de cada una de las capas para documentar visualmente el estado actual del sistema. Posteriormente, se elaboró un informe enfocado tanto en la estética como en las funcionalidades del programa, con el objetivo de realizar un análisis más detallado y cercano en futuras pruebas de calidad.
+
+El informe, junto con las capturas de pantalla, se adjuntó en un archivo RAR para facilitar su consulta y uso durante los próximos ciclos de testing.
+
+--------------------------------------------------------
+
+Interfaz de Usuario (Frontend - F.Z )
+Fecha: 22/10/2024
+
+Hoy se realizaron mejoras significativas en la interfaz de usuario de la aplicación. El fondo de la aplicación fue cambiado a un color gris oscuro para ofrecer una estética más moderna y agradable. Además, se ajustó el color de las letras para asegurar mejor legibilidad y se añadieron tres opciones en el botón de registro: una para persona, otra para empresa y una tercera para administrador.
+
+Como próximo paso, se agregará una opción de registro específica para administradores en la parte de registro, y se trabajará en la creación de tres perfiles diferenciados: uno para persona, uno para empresa, y uno para administrador.
+
+
+Validación (Backend - F.C )
+Fecha: 22/10/2024
+
+En el avance de hoy, la interfaz de usuario para persona ya está completamente funcional. Actualmente, se está trabajando en la reparación de las interfaces correspondientes a los perfiles de administrador y empresa.
+
+Se ha implementado la validación de inicio de sesión a través de Firebase, asegurando que, en caso de que el nombre de usuario o la contraseña no sean correctos, no se permita el acceso. Además, se corrigieron los botones de volver, que ahora están completamente operativos.
+
+Para las pruebas, se ha añadido un usuario de prueba en Firebase para verificar el correcto funcionamiento del inicio de sesión, utilizando la información de los perfiles.
+
+--------------------------------------------------------
 
