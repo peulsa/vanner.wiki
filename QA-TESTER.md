@@ -1,10 +1,10 @@
 # INFORMES DE QA Tester
 
-## Evaluación de la aplicación Tinder de Empleos
+## Evaluación nro.1 de la aplicación SocialLab
 
 Fecha: 21 de octubre del 2024
-Versión probada: [Versión de la app]
-Plataforma: [Ejemplo: Android, iOS]
+Versión probada: vs.4
+Plataforma: Android
 
 ### Resumen:
 La aplicación presenta una interfaz amigable, pero existen problemas críticos relacionados con la
@@ -75,4 +75,4 @@ A continuación, se adjuntan los pantallazos del programa obtenidos y revisados 
 ![fotografia 8](https://github.com/user-attachments/assets/a8b9ee2c-fa03-4bc9-86e8-f477e4d9a62a)
 
 ![fotografia 9](https://github.com/user-attachments/assets/71f1c97e-e298-4be3-9a4b-b0025fcf1427)
-
+------------------------------------------------------------------------------------------------
