@@ -1,7 +1,7 @@
 # Fecha: 09/10/2024
 ## VERSIÓN 1.1
 
-### Menú de Inicio y Registro (Backend- F.C)
+### Menú de Inicio y Registro (Frontend- F.z)
 
 En esta etapa del desarrollo backend del proyecto, se implementó la lógica para la pantalla de inicio, que actúa como un menú principal. Esta pantalla ofrece dos opciones esenciales: "Inicio de Sesión" y "Registro".
 
