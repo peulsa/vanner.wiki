@@ -41,7 +41,7 @@ La empresa puede gestionar vacantes, crear nuevas ofertas laborales, y revisar l
 -Perfil de Administrador:
 El administrador tiene acceso a la gestión completa de usuarios y empresas, pudiendo crear, modificar o eliminar perfiles y actualizar información según sea necesario.
 
-### Pasos a Seguir (Se adjuntarán pantallazos próximamente)
+### Pasos a Seguir (Se adjuntarán pantallazos próximamente describiendo las instrucciones paso a paso)
 A continuación se presentarán capturas de pantalla del programa, ilustrando los pasos básicos para navegar por la app:
 
 -Pantalla de Inicio: Con las opciones de Registro o Login.
