@@ -1,6 +1,6 @@
 # INFORMES DE QA Tester
 
-## Evaluación nro.1 de la aplicación SocialLab
+## Evaluación #1
 
 Fecha: 21 de octubre del 2024
 Versión probada: vs.4
