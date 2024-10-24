@@ -19,6 +19,7 @@ Esta semana se avanzó en la definición de las visuales para los perfiles de us
 
 El siguiente paso será agregar una paleta de colores más atractiva, efectos visuales y otros elementos que mejoren la experiencia de usuario. El objetivo es finalizar la estructura básica hoy para luego concentrarse en los detalles de diseño más refinados en las próximas versiones.
 
+
 -----------------------------------------------
 # Fecha: 16/10/2024
 ## VERSIÓN 1.3
@@ -28,6 +29,9 @@ El siguiente paso será agregar una paleta de colores más atractiva, efectos vi
 En esta fase, se completó la implementación inicial de los perfiles tanto para trabajadores como para empleadores. El enfoque fue crear una estructura sencilla, lo suficientemente flexible para recibir datos desde la base de datos y rellenar los espacios correspondientes. Aunque el diseño no es complejo, el esqueleto de los perfiles está listo para futuras integraciones.
 
 El próximo paso será ajustar los formularios, asegurando que se alineen correctamente con la información de los perfiles. Además, se planifica la implementación de una barra de navegación, que permitirá acceder fácilmente a las diferentes opciones que se irán incorporando al sistema.
+
+### Apoyo a frontend para realizar la validación de los datos de registro (Backend - F.C)
+
 
 -----------------------------------------------
 # Fecha: 17/10/2024
