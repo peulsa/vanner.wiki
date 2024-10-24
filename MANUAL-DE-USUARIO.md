@@ -26,7 +26,9 @@ Al iniciar la aplicación, se accede a la pantalla principal, la cual ofrece las
 Permite al usuario registrarse, con la opción de hacerlo como:
 
 -Trabajador: El usuario completa sus datos personales y puede seleccionar una empresa para postularse a sus vacantes.
+
 -Empresa: El representante de la empresa ingresa información sobre la compañía y puede crear vacantes laborales y gestionar prospectos.
+
 -Login: Si el usuario ya está registrado, puede iniciar sesión proporcionando sus credenciales (correo electrónico y contraseña).
 
 ### Pantalla de Perfiles
