@@ -110,9 +110,10 @@ Para las pruebas, se ha añadido un usuario de prueba en Firebase para verificar
 
 --------------------------------------------------------
 # Fecha: 23/10/2024
-## VERSIÓN 1.6
+## VERSIÓN 1.7
 ### Implementación de Botones de Volver y Registro para Empleadores y Administradores
 
 El líder del equipo brindó apoyo al backend en la implementación y ajuste de funcionalidades clave relacionadas con los botones de la aplicación. Se dejó completamente operativa la funcionalidad de los botones de volver en todas las secciones y se hicieron funcionales los botones de registro para empleadores y administradores. Además, se implementaron las funciones específicas asociadas a los botones en el registro de administrador, asegurando su correcto funcionamiento.
+
 --------------------------------------------------------
 
