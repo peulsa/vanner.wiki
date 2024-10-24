@@ -1,4 +1,4 @@
-## Tabla de avances por fecha
+## Tabla de avances por integrante
 ![tabla](https://github.com/user-attachments/assets/1ab7b484-7d2b-4523-9537-bc61e433ec03)
 
 
