@@ -104,7 +104,7 @@ Como próximo paso, se agregará una opción de registro específica para admini
 
 En el avance de hoy, la interfaz de usuario para persona ya está completamente funcional. Actualmente, se está trabajando en la reparación de las interfaces correspondientes a los perfiles de administrador y empresa.
 
-Se ha implementado la validación de inicio de sesión a través de Firebase, asegurando que, en caso de que el nombre de usuario o la contraseña no sean correctos, no se permita el acceso. Además, se corrigieron los botones de volver, que ahora están completamente operativos.
+Se ha implementado la validación de inicio de sesión a través de Firebase, asegurando que, en caso de que el nombre de usuario o la contraseña no sean correctos, no se permita el acceso. Además, se está trabajando en corregir los botones de volver.
 
 Para las pruebas, se ha añadido un usuario de prueba en Firebase para verificar el correcto funcionamiento del inicio de sesión, utilizando la información de los perfiles.
 
