@@ -84,7 +84,7 @@ También se requiere la creación de un apartado de administrador, donde el admi
 
 
 
-### Captura y Análisis (QA Tester - J.V)
+### Pruebas y Análisis (QA Tester - J.V)
 
 En el avance de hoy, se realizó un análisis exhaustivo de las capas del programa. Se tomaron capturas de pantalla de cada una de las capas para documentar visualmente el estado actual del sistema. Posteriormente, se elaboró un informe enfocado tanto en la estética como en las funcionalidades del programa, con el objetivo de realizar un análisis más detallado y cercano en futuras pruebas de calidad.
 
@@ -120,4 +120,25 @@ Para las pruebas, se ha añadido un usuario de prueba en Firebase para verificar
 El líder del equipo brindó apoyo al backend en la implementación y ajuste de funcionalidades clave relacionadas con los botones de la aplicación. Se dejó completamente operativa la funcionalidad de los botones de volver en todas las secciones y se hicieron funcionales los botones de registro para empleadores y administradores. Además, se implementaron las funciones específicas asociadas a los botones en el registro de administrador, asegurando su correcto funcionamiento.
 
 --------------------------------------------------------
+# Fecha: 24/10/2024
+## VERSIÓN 1.8
+### Mejoras en interfaz de registro para usuarios, empresas, y administradores (Lider - J.O y Backend - F.C )
+
+Se realizaron mejoras significativas en la interfaz de registro para usuarios, empresas, y administradores, logrando una experiencia más intuitiva y funcional. A continuación, los detalles de los cambios implementados:
+
+Funcionalidad de Registro: Ahora, los usuarios, empresas y administradores pueden registrarse y guardar sus datos en la base de datos de manera exitosa. Esta función fue validada para asegurar el registro adecuado y la integridad de los datos en cada perfil.
+
+Inicio de Sesión Diferenciado: Se implementó el inicio de sesión personalizado según el tipo de usuario (usuario, empresa o administrador), permitiendo un acceso segmentado a cada sección de la aplicación.
+
+Validadores de Botones de Avance: En las vistas de usuario, empresa y administrador, se añadieron validaciones de correo electrónico a los botones de avance, de modo que para progresar, el usuario debe ingresar un correo electrónico válido. Esto garantiza que solo información correctamente estructurada sea aceptada, mejorando la calidad de los datos.
+
+--------------------------------------------------------
+
+# Fecha: 25/10/2024
+## VERSIÓN 1.8
+### Pruebas y Análisis (QA Tester - J.V)
+
+En la fecha de hoy, se llevó a cabo un testeo exhaustivo del programa en el que se validaron sus funcionalidades y se revisaron aspectos de diseño y experiencia de usuario. Para complementar el proceso, se adjunta un informe detallado junto con imágenes del programa en ejecución.
+
+Siguiendo un enfoque colaborativo, el tester se encargó de realizar las pruebas de manera autónoma y proporcionó retroalimentación en tiempo real a GPTO para la redacción de un informe claro y técnico. Este informe está diseñado para facilitar el análisis y el seguimiento de los aspectos funcionales y estéticos del programa, asegurando que el contenido sea lo más técnico y comprensible posible para todos los integrantes.
 
