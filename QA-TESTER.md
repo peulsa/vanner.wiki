@@ -63,16 +63,354 @@ mejorar considerablemente la experiencia general, haciéndola más atractiva e i
 A continuación, se adjuntan los pantallazos del programa obtenidos y revisados por el QA Tester durante las pruebas de funcionalidad y estética.
 
 ![fotografia 3](https://github.com/user-attachments/assets/b0ff8d53-d32b-4ee2-8e89-5b853cb6a990)
-
 ![fotografia 4](https://github.com/user-attachments/assets/81a118d8-a7f3-4dff-a96b-9efd292dd854)
 
 ![fotografia 5](https://github.com/user-attachments/assets/f6b97bb0-2d20-4bf4-aa8b-c36bda3f411a)
-
 ![fotografia 6](https://github.com/user-attachments/assets/7418a73d-bb42-4f0d-8f6f-57ff4cdfdbee)
 
 ![fotografia 7](https://github.com/user-attachments/assets/73e7d982-a04a-49c2-98a6-080fe8bd66a9)
-
 ![fotografia 8](https://github.com/user-attachments/assets/a8b9ee2c-fa03-4bc9-86e8-f477e4d9a62a)
 
 ![fotografia 9](https://github.com/user-attachments/assets/71f1c97e-e298-4be3-9a4b-b0025fcf1427)
 ------------------------------------------------------------------------------------------------
+
+## Evaluación #2
+
+Fecha: 25 de octubre del 2024 
+Versión probada: vs.8
+Plataforma: Android 
+
+## Introducción: 
+Este informe detalla las pruebas funcionales realizadas en la aplicación 'Tinder de Empleos'. El 
+objetivo es evaluar la validez de las entradas en los formularios, verificar el correcto funcionamiento 
+de los botones, y asegurar que los datos ingresados por los usuarios cumplan con los estándares 
+requeridos para evitar errores de ingreso o posibles problemas de usabilidad. 
+
+## 1. Plan de Pruebas: 
+El objetivo principal de las pruebas realizadas en la aplicación 'Tinder de Empleos' fue verificar la 
+funcionalidad básica de los componentes clave, asegurar la calidad de los datos ingresados por los 
+usuarios y comprobar la robustez de las validaciones implementadas. Estas pruebas incluyeron tanto 
+pruebas positivas (casos en los que se ingresaron datos válidos y correctos) como pruebas negativas 
+(casos en los que se ingresaron datos incorrectos o no válidos) para evaluar la reacción de la 
+aplicación ante diferentes escenarios. 
+### 1.1. Componentes probados: 
+Se realizaron pruebas exhaustivas en los siguientes módulos críticos de la aplicación: 
+• Formularios de registro para empleadores, trabajadores y administradores: Estos 
+formularios son el primer punto de contacto del usuario con la aplicación, y su correcta 
+implementación es esencial para garantizar una experiencia fluida desde el inicio. Se verificaron 
+los campos obligatorios, la validación de formatos y las restricciones de datos en cada uno de los 
+roles (empleadores, trabajadores y administradores).
+ • Campos obligatorios y validación de datos: Se evaluaron las validaciones en campos 
+obligatorios como nombres, correos electrónicos, contraseñas y números de identificación (RUT). 
+La ausencia de validación o la validación inadecuada en estos campos puede generar entradas 
+incorrectas que comprometan la integridad de los datos en la base de datos. 
+• Navegación: Se probó la funcionalidad de los botones 'Enviar' y 'Volver' en los formularios, para 
+asegurar que la navegación entre pantallas fuera coherente y sin errores. 
+
+### 1.2. Pruebas funcionales realizadas: 
+Las pruebas funcionales incluyeron diferentes escenarios en los que se utilizaron datos válidos e 
+inválidos para evaluar el comportamiento de la aplicación. A continuación, se describen las 
+principales pruebas realizadas: 
+• Validación de correos electrónicos: 
+ Durante las pruebas, se ingresó un correo electrónico con formato válido (ejemplo: 
+"usuario@dominio.com") para verificar si el sistema aceptaba correctamente el dato. El 
+formulario procesó el ingreso sin inconvenientes, confirmando que la aplicación permite 
+el registro de correos electrónicos con el símbolo "@" incluido en la estructura. 
+
+ Sin embargo, al realizar pruebas adicionales, se encontró que la validación actual solo 
+verifica la presencia del carácter "@", sin restringir otros aspectos clave del formato del 
+correo electrónico. Esto significa que la aplicación permite registros con dominios o 
+servicios incompletos o inusuales, como "usuario@p.co" o "usuario@gmai.co", los cuales 
+no suelen ser correos válidos en contextos profesionales. Este tipo de entradas se 
+aceptan tanto en el registro de empresas como en el de empleados, lo cual compromete 
+la calidad de los datos ingresados. 
+
+ Recomendación: Es importante implementar una validación más robusta para el campo 
+de correo electrónico, que además de verificar el símbolo "@", compruebe la estructura 
+completa del dominio, incluyendo una longitud mínima en el dominio y el uso de dominios 
+de nivel superior (TLD) comunes y reconocidos, como ".com", ".org" o ".net". Esta mejora 
+fortalecería la precisión de los datos y reduciría la probabilidad de errores en la 
+comunicación y en el uso de las funciones que dependen de un correo electrónico válido. 
+
+• Inicio de sesión restringido: Se realizaron pruebas para confirmar que solo los usuarios 
+previamente registrados (ya sea como empresa o trabajador) pudieran acceder al sistema. Para 
+ello: 
+ Primero, se intentó iniciar sesión con un usuario registrado exitosamente en la base de 
+datos. El sistema permitió el acceso sin inconvenientes, lo que confirma que los usuarios 
+previamente registrados pueden iniciar sesión correctamente. 
+ Luego, se intentó ingresar con un correo electrónico que no estaba registrado en el sistema que contenía un error similar al que se usó en las pruebas de validación de correos. El sistema impidió el acceso, indicando que el correo o la contraseña no coincidían con los registros existentes. Esto demuestra que el sistema no permite el acceso a usuarios no registrados, incluso si el correo electrónico es similar a uno existente. 
+Esta validación es crucial para prevenir intentos de suplantación de identidad o errores en el inicio de sesión. 
+
+### 1.3. Pruebas adicionales de validaciones de formularios: 
+Además de las pruebas relacionadas con los correos electrónicos, se llevaron a cabo pruebas para 
+verificar las validaciones de otros campos obligatorios: 
+• Validación del RUT en formularios de administrador y empresas: Se ingresaron RUTs válidos 
+y no válidos para verificar si el sistema aceptaba entradas incorrectas. En las pruebas se detectó 
+que el formulario de administrador no validaba correctamente el formato del RUT, lo que permitía 
+el ingreso de números como '15', que no son un RUT válido en Chile. Esta deficiencia es crítica, 
+ya que un RUT inválido afecta la autenticidad de los datos y la capacidad de rastreo de usuarios. 
+• Restricciones en campos de texto (nombre y puesto): Se probaron restricciones de longitud 
+mínima en los campos de texto en los formularios de registro, con énfasis en los campos 'nombre' 
+y 'puesto'. Los formularios permitieron el ingreso de datos demasiado cortos, como nombres de 
+un solo carácter o puestos no descriptivos, lo que afecta negativamente la calidad de los datos. 
+Se recomendó establecer una longitud mínima de caracteres para garantizar que los usuarios 
+ingresen datos completos y válidos. 
+
+### 1.4. Justificación técnica de las pruebas: 
+El enfoque de las pruebas funcionales y de validación se basó en asegurar que la aplicación 'Tinder 
+de Empleos' cumpliera con los estándares básicos de seguridad, integridad de datos y experiencia 
+de usuario. Las pruebas de correos electrónicos y RUT están diseñadas para evitar que se 
+introduzcan datos incorrectos que podrían llevar a inconsistencias en la base de datos o 
+vulnerabilidades en el sistema. 
+
+• Validación de formato de correos electrónicos: La validación del correo electrónico mediante 
+expresiones regulares es una práctica estándar en el desarrollo de aplicaciones web y móviles. 
+Esta validación asegura que los correos ingresados cumplan con el formato requerido, lo que 
+previene errores en la comunicación y la recuperación de contraseñas. Al rechazar correos 
+similares pero inválidos, la aplicación se protege contra intentos de registro maliciosos o entradas 
+incorrectas. 
+
+• Inicio de sesión basado en registros previos: La implementación de un sistema que solo 
+permite el acceso a usuarios previamente registrados es fundamental para garantizar la 
+seguridad y privacidad de los datos. Este enfoque asegura que solo los usuarios con credenciales 
+válidas puedan acceder a la plataforma, reduciendo el riesgo de accesos no autorizados o 
+intentos de fraude. 
+
+• Validación del RUT: La validación del RUT, mediante el uso de un algoritmo de dígito verificador, 
+es esencial en cualquier aplicación que opere en Chile y maneje datos de identificación personal. 
+Esta verificación previene el ingreso de RUTs falsos o incorrectos, mejorando la calidad y 
+fiabilidad de los datos almacenados en la base de datos. 
+
+## 2. Ejecución de Pruebas: 
+Durante la ejecución de pruebas de la aplicación 'Tinder de Empleos', se llevaron a cabo validaciones 
+exhaustivas en todos los formularios y campos de datos, incluyendo aquellos correspondientes a 
+administradores, empresas y empleados. Estas pruebas no solo verificaron la funcionalidad básica y las 
+validaciones de formato en cada campo, sino también la capacidad de la aplicación para navegar de 
+manera fluida entre actividades, avanzando a la siguiente pantalla solo cuando los datos son correctos. 
+Sin embargo, se observó que algunas validaciones, particularmente las de longitud mínima en ciertos 
+campos, resultaron insuficientes para mantener la calidad de los datos capturados. 
+
+### 2.1. Validación de campos en formularios de administrador, empresa y empleado: 
+Se realizaron pruebas individuales para validar la funcionalidad y la integridad de cada campo en los 
+formularios de registro. Estas pruebas se centraron en asegurar que los datos capturados fueran 
+precisos, estuvieran en el formato adecuado, y que se evitaran entradas incorrectas o incompletas que 
+pudieran comprometer la integridad de la base de datos. 
+
+• Formulario de Administrador: 
+ Campo de RUT: Este campo es esencial para la identificación de los administradores y su 
+validación es crucial. Durante las pruebas, se verificó si el sistema aceptaba RUTs válidos 
+y se rechazaban aquellos que no seguían el formato establecido. Sin embargo, se encontró 
+que el campo permite ingresar valores numéricos que no cumplen con el formato estándar 
+de Chile, aceptando entradas con pocos dígitos o sin dígito verificador, lo cual representa 
+una vulnerabilidad en la gestión de datos. 
+
+ Campos de nombre y puesto: Se probó la funcionalidad de longitud mínima en estos 
+campos, descubriéndose que permiten el ingreso de un solo carácter, lo cual no es 
+representativo de datos reales. Esto implica que los nombres y puestos pueden quedar 
+incompletos, afectando la integridad de los registros. Se sugiere implementar una longitud 
+mínima de 3 caracteres para el campo de nombre y de 5 caracteres para el campo de 
+puesto, asegurando entradas completas y válidas. 
+
+• Formulario de Empresa: 
+ Campo de correo electrónico: Se ingresaron correos en diferentes formatos, validando si 
+el sistema podía rechazar dominios inusuales o servicios incompletos. Actualmente, la 
+validación permite cualquier estructura que contenga el símbolo "@", aceptando dominios 
+de un solo carácter (ejemplo: "empresa@p.co") o servicios inexistentes, lo que afecta la 
+autenticidad de los datos de contacto. 
+
+ Campo de nombre de la empresa: La aplicación permite el ingreso de nombres 
+extremadamente cortos, lo cual no es adecuado para un campo que debería representar 
+un nombre de empresa. Se recomienda establecer un mínimo de caracteres para asegurar 
+que se ingrese un nombre completo y representativo. 
+
+• Formulario de Empleado: 
+ Campo de nombre completo: Al igual que en los otros formularios, se probó si el sistema 
+validaba la longitud de los nombres. Se encontró que es posible registrar un nombre de un 
+solo carácter, lo cual es insuficiente y no cumple con el estándar esperado. Esto afecta el 
+uso de datos personales para identificación y comunicación.
+ 
+ Campo de correo electrónico: Al igual que en el formulario de empresa, el campo de correo 
+electrónico solo verifica el símbolo "@", lo que permite registros con dominios incorrectos 
+ incompletos, afectando la fiabilidad del contacto. 
+
+### 2.2. Validación de los botones de navegación (‘Siguiente’): 
+Además de verificar la validez de los datos en los formularios, se realizaron pruebas sobre los botones 
+de navegación, en particular el botón ‘Siguiente’, que permite al usuario avanzar a la siguiente actividad o pantalla en el proceso de registro o ingreso de datos. Este botón fue testeado en cada formulario para 
+confirmar que su funcionalidad estaba condicionada a la verificación de los datos. 
+
+• Comportamiento Condicional del Botón ‘Siguiente’: 
+ En cada formulario (administrador, empresa, empleado), se probó el botón ‘Siguiente’ 
+ingresando datos válidos e inválidos para observar si el sistema permitía avanzar de 
+acuerdo con la validación de los datos. 
+
+ Actualmente, el botón ‘Siguiente’ permite avanzar únicamente cuando todos los campos 
+obligatorios cumplen con las validaciones mínimas. No obstante, debido a las validaciones 
+insuficientes en términos de longitud y formato en algunos campos, es posible que datos 
+incompletos o no representativos, como nombres o puestos de un solo carácter, sean 
+aceptados, permitiendo al usuario pasar a la siguiente pantalla con información deficiente. 
+
+ Este comportamiento indica que, aunque el botón ‘Siguiente’ cumple con su función de 
+permitir el avance solo en casos de validación exitosa, las validaciones actuales requieren 
+refuerzo para asegurar que los datos ingresados sean completos y de calidad. Sin este 
+ajuste, existe el riesgo de que datos irrelevantes o incompletos ingresen en el flujo de la 
+aplicación, afectando la consistencia de la información. 
+
+### 2.3. Justificación técnica de la validación de botones y campos: 
+El diseño condicional del botón ‘Siguiente’ y la validación individual de los campos son elementos críticos 
+para garantizar la integridad de los datos en una aplicación que depende de información precisa de sus 
+usuarios. A continuación, se describen los beneficios y la lógica técnica detrás de estas validaciones: 
+
+• Validación de campos obligatorios y formato: Cada campo fue probado para asegurar que el 
+sistema aplicara las validaciones adecuadas en función de su tipo y formato. Estas validaciones 
+evitan el ingreso de datos incorrectos o incompletos, lo cual es crucial para la autenticidad y el 
+uso confiable de los datos en la aplicación. Sin embargo, el sistema actual requiere ajustes para 
+asegurar que se cumplan estándares mínimos de longitud en campos críticos como nombre, 
+puesto y nombre de empresa. 
+
+• Botón ‘Siguiente’ condicionado a la validación exitosa de datos: Esta característica previene 
+errores y entradas incompletas en el flujo de navegación de la aplicación. Al condicionar el botón 
+‘Siguiente’ a la validación de todos los campos obligatorios, se asegura que los usuarios solo 
+puedan avanzar cuando los datos son correctos. No obstante, la falta de verificación de longitud 
+adecuada en algunos campos implica que los datos pueden ser insuficientes, afectando la calidad 
+general de la información capturada. 
+
+• Mensajes de error e indicación de correcciones: Cuando un campo no cumple con el formato o la 
+longitud adecuada, el sistema despliega mensajes de error visibles que señalan los errores 
+específicos, facilitando la corrección y mejorando la experiencia de usuario. Esto es 
+especialmente importante en el caso de aplicaciones que manejan datos personales y de 
+contacto, ya que errores en estos campos pueden afectar la funcionalidad y seguridad de la 
+plataforma. 
+
+Esta validación detallada de campos y navegación asegura un flujo de uso coherente en la aplicación, 
+aunque se recomienda fortalecer la verificación de longitud para mejorar la calidad de los datos y evitar 
+el ingreso de información incompleta. 
+
+## 3. Validación de Correcciones: 
+La validación de correcciones se centra en mejorar la integridad de los datos y la seguridad de la 
+aplicación, atendiendo a los errores detectados durante las pruebas iniciales. A continuación, se detallan 
+las correcciones y sus justificaciones, así como los efectos esperados en la calidad de los datos y la 
+experiencia del usuario: 
+### 3.1. Validación del RUT en el formulario de administrador: 
+El RUT (Rol Único Tributario) es un identificador único en Chile que sigue un formato específico y 
+requiere un dígito verificador. En las pruebas iniciales, se detectó que el formulario permite ingresar 
+RUTs no válidos, como números de solo dos cifras o sin el dígito verificador. Este problema es crítico, 
+ya que la falta de validación del RUT permite registros inválidos, lo cual no solo compromete la calidad 
+de los datos, sino que también afecta el procesamiento y autenticación en el sistema. 
+
+Corrección propuesta: Implementar una validación basada en el algoritmo estándar para verificar el 
+dígito verificador del RUT, asegurando que cada número ingresado corresponda a un RUT válido. 
+Adicionalmente, la interfaz debe mostrar un mensaje de error claro cuando se ingrese un RUT incorrecto, 
+guiando al usuario sobre el formato requerido. 
+
+Impacto esperado: Al asegurar que el RUT cumpla con el formato correcto, se fortalece la base de 
+datos de usuarios, eliminando entradas incorrectas que podrían generar confusión o problemas en el 
+uso de la aplicación. Además, esta validación aumenta la confiabilidad de la aplicación desde la 
+perspectiva del usuario, ya que se sentirá seguro de que sus datos son tratados con seriedad y precisión. 
+
+### 3.2. Longitud mínima en los campos de nombre y puesto: 
+La longitud de los campos de texto, como el nombre y el puesto, es fundamental para garantizar que los 
+datos sean significativos y reflejen información real. Durante las pruebas, se observó que estos campos 
+permiten ingresar un solo carácter, lo cual es insuficiente para cumplir con el propósito de identificación 
+y descripción de los usuarios y puestos. 
+
+Corrección propuesta: Imponer una longitud mínima de caracteres (por ejemplo, 3 caracteres para 
+nombres y 5 para el campo de puesto) y añadir una verificación que evite el uso de caracteres especiales 
+que no son relevantes en estos campos. Esto permitirá una mayor coherencia en los datos, ya que un 
+nombre de un solo carácter o un puesto indeterminado no tienen sentido en un contexto profesional.
+ 
+Impacto esperado: Al implementar estas restricciones, se asegura que los datos sean más completos 
+y realistas, lo que facilita tanto la identificación de usuarios en la aplicación como la generación de 
+estadísticas internas o informes. Además, contribuye a una mejor experiencia para el usuario, evitando 
+errores al momento de registro o ingreso de datos personales. 
+
+### 3.3. Formato de correos electrónicos: 
+El correo electrónico es un campo esencial para la comunicación y recuperación de contraseñas en la 
+aplicación, por lo que su correcta validación es crucial. Durante la prueba, se encontró que el formulario 
+permite dominios de un solo carácter (por ejemplo, 'p.com' o 'a.co'), lo cual no es común ni válido en un 
+entorno profesional. 
+
+Corrección propuesta: Reforzar la validación del campo de correo electrónico para que, además del 
+símbolo '@', se exija un dominio de al menos dos caracteres y un dominio de nivel superior (TLD) de 
+longitud mínima (por ejemplo, .com, .org). También se podría considerar una lista de TLDs válidos o una 
+longitud mínima y máxima para el campo completo de correo, lo cual asegurará que el email sea realista 
+y utilizable. 
+
+Impacto esperado: La validación reforzada del correo electrónico aumenta la calidad y utilidad de la 
+base de datos, asegurando que cada usuario registre un correo válido. Esto es especialmente importante 
+para la comunicación con el usuario, ya que evita problemas de entrega de notificaciones, correos de 
+verificación o recuperación de cuenta. Los usuarios percibirán también una mayor profesionalidad y 
+seriedad en la aplicación al cumplir con estos estándares de validación. 
+
+### 3.4. Otras validaciones recomendadas: 
+Además de las validaciones específicas, se recomienda implementar un sistema de mensajes de error 
+claro y visible para el usuario. Esto incluye resaltar los campos que requieren corrección y ofrecer 
+sugerencias o formatos de ejemplo para guiar al usuario en el ingreso de datos correctos.
+ 
+• Retroalimentación visual: Al mostrar un mensaje de error cuando el formato del RUT, la longitud 
+de los nombres o el correo no cumplen con el estándar, se facilita la corrección inmediata de 
+errores. Esta retroalimentación visual ayuda a minimizar la frustración del usuario y le permite 
+completar el registro sin necesidad de intentos adicionales. 
+
+• Revalidación automática: En la medida de lo posible, implementar una validación en tiempo real 
+que informe al usuario de los errores a medida que ingresa sus datos. Esto no solo ahorra tiempo, 
+sino que optimiza la experiencia del usuario y reduce las tasas de error. 
+
+Impacto esperado: Una aplicación que ofrece retroalimentación clara y en tiempo real genera confianza 
+y satisfacción en el usuario, ya que le permite corregir errores fácilmente y completar su registro de 
+manera efectiva. Al implementar estas validaciones adicionales, se mejora significativamente la 
+precisión de los datos y la percepción de calidad en el servicio.
+
+![65ee2b82-d235-4d22-b037-b80d66401f94](https://github.com/user-attachments/assets/ab1ba788-bef9-4df2-af78-11ad6e59fe06)
+
+## 5. Evaluación Estética:
+ La aplicación presenta una estructura visual ordenada, pero tiene áreas de oportunidad para 
+mejorar la experiencia visual y la interacción del usuario: 
+- Uso del color: El esquema de color predominante es oscuro, lo cual, si bien es atractivo para 
+algunos usuarios, podría no serlo para todos. Se sugiere incorporar una opción de modo claro o una 
+selección de colores más amplia, que permita a los usuarios personalizar su experiencia. Esta 
+personalización es importante para mejorar la comodidad y accesibilidad, adaptándose a preferencias 
+personales y condiciones de uso variadas. 
+- Tipografía y jerarquía visual: Aunque la tipografía actual es legible, la jerarquía visual entre 
+títulos y campos de texto podría reforzarse. Aumentar el tamaño o peso de los títulos permite guiar 
+mejor al usuario y mejorar la navegación. Esto es especialmente relevante en dispositivos móviles, 
+donde el espacio es limitado y la claridad en los textos ayuda a una experiencia fluida. - 
+Retroalimentación visual de los botones: Los botones en la aplicación presentan una 
+retroalimentación limitada. La inclusión de efectos visuales, como cambios de color o pequeñas 
+animaciones al presionarlos, puede brindar una sensación de respuesta instantánea, mejorando la 
+confianza del usuario en la aplicación y reduciendo posibles confusiones. 
+- Validaciones visuales de errores: La visibilidad de los errores en los campos de entrada es 
+fundamental para una buena experiencia de usuario. Al destacarse en color o con mensajes claros, 
+los errores se hacen más evidentes, ayudando al usuario a identificar rápidamente los campos que 
+necesitan corrección. 
+- Esta evaluación estética resalta elementos claves para hacer la aplicación no solo funcional, 
+sino también intuitiva y atractiva. Las mejoras visuales recomendadas no solo incrementarán la 
+usabilidad, sino que también podrán influir positivamente en la percepción y satisfacción del usuario. 
+ 
+## Conclusión: 
+En conclusión, la aplicación se encuentra en una fase avanzada de desarrollo, pero es necesario 
+abordar problemas críticos en las validaciones de formularios. La ausencia de validaciones en el 
+formato del RUT, la longitud mínima en los campos de texto y la validación de correos electrónicos 
+representan puntos débiles que deben ser corregidos antes de avanzar a una fase de producción. 
+Adicionalmente, se recomienda mejorar la retroalimentación visual de los botones y los errores de 
+validación para que sean más visibles e intuitivos para los usuarios.
+
+
+### Imágenes
+A continuación, se adjuntan los pantallazos del programa obtenidos y revisados por el QA Tester durante las pruebas de funcionalidad y estética.
+
+![a7b80507-4fb2-45b8-834f-21e65f920aae](https://github.com/user-attachments/assets/33a9cf4d-27cf-4c48-957f-72b8e391490a)
+![fa9db700-2ba8-4fb3-98a8-07bf8432586e](https://github.com/user-attachments/assets/afe63fbb-9427-4f12-bc66-33595e0265ab)
+
+![e1640239-6a06-406a-99fc-3ea70403ef62](https://github.com/user-attachments/assets/bee0917b-19e6-4209-bdc6-424d1ef9f2d0)
+![ffdd8d38-7d15-42cd-bb78-01d968e8e8c7](https://github.com/user-attachments/assets/d5b757c0-6444-489a-bfec-837a097a9500)
+
+![c2d8d2e6-356d-4c93-99ef-23a6ddb6db81](https://github.com/user-attachments/assets/ae121388-f940-4d73-a007-856433f9f2cf)
+![203eed7f-54f2-4a34-9d14-b6e7fe660ffd](https://github.com/user-attachments/assets/01861c58-7d7a-4517-8e74-a8cc16e2d84a)
+
+![9859bd85-744e-4b21-ac59-f22f46c25a8c](https://github.com/user-attachments/assets/a504ccc9-4c23-4307-9cb6-1b8ebce46769)
+![20824197-a93f-4acc-af5d-0d1e0e5072eb](https://github.com/user-attachments/assets/70ba73a7-f776-438e-b959-91e2f580e34a)
+
+![99004a66-6988-4215-8d6c-c2ea169a24ea](https://github.com/user-attachments/assets/cf5c096f-7e10-4809-85fe-3bb09fdc6040)
+![2a2bc0f1-52ef-425c-9429-571951fd7185](https://github.com/user-attachments/assets/add1365a-4a82-4f7a-8d6e-fc3177e81028)
+
+
