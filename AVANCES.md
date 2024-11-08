@@ -142,3 +142,46 @@ En la fecha de hoy, se llevó a cabo un testeo exhaustivo del programa en el que
 
 Siguiendo un enfoque colaborativo, el tester se encargó de realizar las pruebas de manera autónoma y proporcionó retroalimentación en tiempo real a GPTO para la redacción de un informe claro y técnico. Este informe está diseñado para facilitar el análisis y el seguimiento de los aspectos funcionales y estéticos del programa, asegurando que el contenido sea lo más técnico y comprensible posible para todos los integrantes.
 
+--------------------------------------------------------
+# Fecha: 04/11/2024
+## VERSIÓN 1.9
+### Cambio en nombres y vistas (LIDER - J.O)
+
+Se renombró la vista activity_signup_form.xml a activity_register_form.xml para mejorar la claridad en la estructura de archivos del proyecto.
+Modificación del flujo de registro: Ahora, el registro requiere únicamente un correo electrónico y una contraseña, acompañado de un radio button para seleccionar si se registra como usuario o empresa:
+* Registro de empresa: Si el usuario selecciona "Empresa", el sistema guardará el correo y la clave en la base de datos, redirigiendo a una vista de información adicional específica para empresas. Una vez completados los datos, se almacenan en la base de datos, asociados al correo y la clave iniciales.
+* Registro de usuario: En el caso de seleccionar "Usuario", el sistema redirige a una vista de llenado de información personal para el usuario. Los datos se almacenan con el correo y la clave ingresados inicialmente.
+
+--------------------------------------------------------
+
+# Fecha: 05/11/2024
+## VERSIÓN 1.9
+### Cambio de roles en el equipo (LIDER - J.O)
+
+Tras la renuncia del miembro encargado de Front-End, el líder del proyecto asumió temporalmente las tareas de codificación. 
+J.O. asumió el rol de Back-End, mientras que F.C. tomó el cargo de Front-End, permitiendo una adecuada redistribución de tareas.
+Mejoras en las vistas de perfil:
+* Vista de perfil de usuario: Ahora, al iniciar sesión como usuario, se cargan los datos guardados previamente, lo que permite que las empresas visualicen el perfil del usuario para evaluar posibles contrataciones.
+Vista de perfil de empresa: Aunque aún no se cargan datos visualmente, se han implementado mejoras para que los datos se guarden correctamente en la base de datos.
+* Vista de perfil de administrador: Se añadió una vista para que, al iniciar sesión con credenciales predefinidas, los administradores puedan gestionar la creación de nuevos administradores, ver la lista de usuarios y cerrar sesión.
+
+--------------------------------------------------------
+
+# Fecha: 06/11/2024
+## VERSIÓN 1.9
+### Mejoras en vistas de perfil y lógica interna (LIDER - J.O)
+
+Se realizaron ajustes en las vistas de perfil para usuarios, empresas y administradores, así como en la lógica interna del sistema. Ahora, al iniciar sesión, cada perfil (usuario, empresa o administrador) puede cargar su información (nombre, correo y cargo) con precisión.
+
+Creación de clases estructurales: Se implementaron clases necesarias para el manejo de datos a lo largo del proyecto, mejorando la modularidad y escalabilidad del código.
+
+Evolución de la base de datos:
+* Primera versión: Contenía solo información de usuarios.
+* Segunda versión: Se incluyeron datos para usuarios y empresas.
+* Tercera versión: Se expandió para admitir usuarios, empresas y administradores, con cada uno gestionando su información relevante.
+
+Funcionalidad diferenciada de inicio de sesión: 
+El sistema ahora identifica el tipo de perfil (usuario, empresa o administrador) en el momento del inicio de sesión y despliega una tarjeta de presentación con los datos más relevantes de cada tipo de usuario.
+
+Interacciones entre usuarios y empresas: 
+El sistema permite que las empresas vean perfiles de usuarios para evaluar contrataciones y los usuarios puedan acceder a ofertas de trabajo publicadas por empresas. En el apartado de administrador, se están puliendo detalles para mejorar la experiencia y funcionalidad.
