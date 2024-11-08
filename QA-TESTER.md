@@ -59,19 +59,7 @@ campos para evitar errores tipográficos que afecten la experiencia del usuario.
 profunda de la estética, enfocada en colores, tipografía y retroalimentación visual, ayudaría a
 mejorar considerablemente la experiencia general, haciéndola más atractiva e interactiva.
 
-### Imágenes
-A continuación, se adjuntan los pantallazos del programa obtenidos y revisados por el QA Tester durante las pruebas de funcionalidad y estética.
 
-![fotografia 3](https://github.com/user-attachments/assets/b0ff8d53-d32b-4ee2-8e89-5b853cb6a990)
-![fotografia 4](https://github.com/user-attachments/assets/81a118d8-a7f3-4dff-a96b-9efd292dd854)
-
-![fotografia 5](https://github.com/user-attachments/assets/f6b97bb0-2d20-4bf4-aa8b-c36bda3f411a)
-![fotografia 6](https://github.com/user-attachments/assets/7418a73d-bb42-4f0d-8f6f-57ff4cdfdbee)
-
-![fotografia 7](https://github.com/user-attachments/assets/73e7d982-a04a-49c2-98a6-080fe8bd66a9)
-![fotografia 8](https://github.com/user-attachments/assets/a8b9ee2c-fa03-4bc9-86e8-f477e4d9a62a)
-
-![fotografia 9](https://github.com/user-attachments/assets/71f1c97e-e298-4be3-9a4b-b0025fcf1427)
 ------------------------------------------------------------------------------------------------
 
 ## Evaluación #2
@@ -414,3 +402,97 @@ A continuación, se adjuntan los pantallazos del programa obtenidos y revisados 
 ![2a2bc0f1-52ef-425c-9429-571951fd7185](https://github.com/user-attachments/assets/add1365a-4a82-4f7a-8d6e-fc3177e81028)
 
 
+--------------------------------------------------------------------------------------------------------------------------
+
+
+Informe de QA para la Aplicación 'Tinder de Empleos'
+
+1. Introducción
+Este informe detalla las pruebas funcionales y de validación realizadas en la aplicación 'Tinder de Empleos' para asegurar que las actividades clave y las funcionalidades básicas operen correctamente. Se evaluaron las actividades de registro, formularios de empleador y trabajador, perfiles de usuario y empresa, y otras funcionalidades relevantes.
+
+2. Resumen del Plan de Pruebas
+El plan de pruebas incluyó la verificación de la funcionalidad de los botones, la validación de campos en el registro de usuarios y empresas, y la revisión de la integridad de la base de datos. También se evaluaron las validaciones en los formularios de registro y la funcionalidad de la vista de administrador.
+
+3.-Tabla de Pruebas Realizadas, Errores y Soluciones Propuestas
+
+
+4. Explicación Detallada de las Pruebas
+Prueba 1: Validación de botones de registro
+
+Descripción: Se verificó que los botones de enviar, volver y los radio buttons en la pantalla de registro funcionaran correctamente. Al presionar el botón de envío, se mostró un mensaje de confirmación de registro exitoso.
+Resultados: Los botones y la navegación funcionaron según lo esperado, proporcionando una experiencia de usuario adecuada.
+Prueba 2: Registro de empleado y vista de perfil
+
+Descripción: Se registró un empleado usando credenciales de prueba y se comprobó que los datos ingresados se mostraran correctamente en la vista de perfil.
+Resultados: Aunque la funcionalidad básica fue correcta, se detectó la falta de validaciones de longitud mínima en los campos de nombre, país y ciudad.
+Recomendación: Implementar validaciones para mejorar la integridad de los datos.
+Prueba 3: Validación de formato de correo electrónico
+
+Descripción: Se ingresó un correo con formato incorrecto y se verificó que la aplicación mostrara un mensaje de error.
+Resultados: La validación funcionó, pero el mensaje estaba en inglés.
+Recomendación: Traducir los mensajes de error al español.
+Prueba 4: Comprobación de campos numéricos
+
+Descripción: Se probó que el teclado cambiara a numérico en campos como la edad.
+Resultados: El teclado se cambiaba correctamente, pero se detectaron problemas de validación de longitud en otros campos.
+Recomendación: Añadir validaciones más estrictas para evitar entradas incorrectas.
+
+Prueba 5: Registro de empresa con validación de campos
+Descripción: Se probó el registro con un correo incorrecto y una clave corta.
+Resultados: La validación de correo y clave funcionó, pero el sistema permitía enviar formularios con campos vacíos.
+Recomendación: Implementar validaciones obligatorias en los campos.
+Prueba 6: Creación de nuevos administradores
+
+Descripción: Se verificó la creación de administradores y se observaron validaciones de campos vacíos.
+Resultados: Se permitieron entradas con datos mínimos no válidos.
+Recomendación: Implementar validaciones de tipo de datos y longitud.
+Prueba 7: Registro y acceso con credenciales de empleado
+
+Descripción: Se registraron credenciales y se comprobó el acceso.
+Resultados: Funcionó correctamente, pero es necesaria una mayor seguridad en las credenciales.
+Recomendación: Reforzar la seguridad del backend.
+Prueba 8: Acceso al sistema como administrador
+
+Descripción: Se verificó el acceso y la creación de administradores.
+Resultados: Se detectaron problemas en la validación de longitud mínima.
+Recomendación: Agregar validaciones de longitud en el backend.
+
+Prueba 9: Validación de campos de registro con datos mínimos
+Descripción: Se ingresaron datos mínimos y se verificó el envío.
+Resultados: El sistema permitió el envío.
+Recomendación: Añadir validaciones más estrictas.
+
+Prueba 10: Verificación de la base de datos tras registro
+Descripción: Se comprobó que los datos se guardaran.
+Resultados: Se permitió el almacenamiento de datos incompletos.
+Recomendación: Mejorar las validaciones en el backend.
+
+Prueba 11: Validación de tipos de datos en la creación de administradores
+Descripción: Se probaron entradas numéricas en campos de texto.
+Resultados: Se permitió la entrada incorrecta.
+Recomendación: Implementar restricciones de tipo de datos.
+
+Prueba 12: Búsqueda de usuarios en la vista de administrador
+Descripción: Se probó la funcionalidad de búsqueda.
+Resultados: Funcionó, pero con criterios de búsqueda mínimos.
+Recomendación: Requerir un mínimo de caracteres.
+
+5. Tabla de Responsabilidades para los Cambios
+
+
+6. Criterio Crítico de la Estética del Programa (Extenso)
+El diseño de la aplicación es funcional y permite una navegación intuitiva entre las distintas vistas. Sin embargo, hay aspectos estéticos que pueden mejorarse para proporcionar una experiencia de usuario más atractiva y moderna:
+
+Uniformidad Visual: La aplicación presenta inconsistencias en la elección de colores y tipografía que afectan la coherencia visual. Se recomienda usar una paleta de colores unificada y fuentes consistentes en todas las vistas para dar una identidad visual clara. Esto no solo mejorará la apariencia general, sino que también contribuirá a una experiencia de usuario más fluida.
+
+Feedback Visual: La falta de retroalimentación visual en los botones y campos de texto reduce la percepción de interactividad y dinamismo en la aplicación. Implementar efectos de hover, cambios de color y transiciones suaves al presionar botones mejoraría significativamente la experiencia del usuario, dando una sensación de mayor modernidad y profesionalidad.
+
+Distribución de los Elementos: Se observó que algunos formularios tienen una distribución que genera espacios vacíos excesivos o que hacen que la interfaz se sienta demasiado cargada. Reorganizar los elementos del layout para optimizar el uso del espacio y mejorar la distribución visual de los campos y botones es clave para la legibilidad y accesibilidad.
+
+Accesibilidad: Actualmente, la aplicación no presenta características de accesibilidad evidentes, como contraste de colores adecuado o opciones de ajuste de texto. Para atraer a una audiencia más amplia y cumplir con estándares de accesibilidad, se recomienda implementar características como ajuste de tamaño de fuente, soporte para lectores de pantalla y opciones de alto contraste.
+
+Elementos Visuales Adicionales: La inclusión de íconos representativos y gráficos sutiles puede hacer que la interfaz sea más amigable y atractiva. Se recomienda el uso de iconografía y elementos gráficos que ayuden a guiar al usuario sin saturar la interfaz.
+
+Estilo de Diseño Moderno: Adaptar la aplicación a un enfoque más contemporáneo de diseño, como Material Design 3, ayudará a actualizar la apariencia y a mantener la relevancia de la aplicación en términos de expectativas de los usuarios actuales.
+
+Conclusión: La aplicación presenta una estructura funcional adecuada, pero mejorar la estética visual y la accesibilidad permitirá que la experiencia de usuario sea más profesional y satisfactoria. Se recomienda un rediseño enfocado en la uniformidad, retroalimentación visual, y la inclusión de características de accesibilidad para aumentar el valor y la usabilidad de la aplicación.
