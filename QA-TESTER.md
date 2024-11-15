@@ -502,3 +502,124 @@ Accesibilidad: Actualmente, la aplicación no presenta características de acces
 * Estilo de Diseño Moderno: Adaptar la aplicación a un enfoque más contemporáneo de diseño, como Material Design 3, ayudará a actualizar la apariencia y a mantener la relevancia de la aplicación en términos de expectativas de los usuarios actuales.
 
 Conclusión: La aplicación presenta una estructura funcional adecuada, pero mejorar la estética visual y la accesibilidad permitirá que la experiencia de usuario sea más profesional y satisfactoria. Se recomienda un rediseño enfocado en la uniformidad, retroalimentación visual, y la inclusión de características de accesibilidad para aumentar el valor y la usabilidad de la aplicación.
+
+--------------------------------------------------------------------------------------------------------------------------
+
+## Evaluación #4
+
+Fecha: 15 de noviembre del 2024 
+Versión probada: vs.0.12
+Plataforma: Android 
+
+Informe de QA para la Aplicación 'Tinder de Empleos'
+1. Introducción
+Este informe tiene como objetivo documentar las pruebas realizadas en la aplicación 'Tinder de Empleos', evaluando la funcionalidad, validación de formularios, y aspectos de diseño. Se enfoca en asegurar que la aplicación cumpla con los criterios de calidad establecidos y proporcionar recomendaciones para mejorar la experiencia del usuario y la seguridad del sistema.
+
+2. Resumen del Plan de Pruebas
+Se llevaron a cabo pruebas detalladas para validar la funcionalidad de botones, la gestión de formularios, la autenticación de usuarios y la integridad de los datos almacenados. Las pruebas también incluyeron la verificación de mensajes de error, validaciones de campos, y nuevas funcionalidades de creación y visualización de trabajos.
+
+3. Tabla de Pruebas Realizadas, Errores y Soluciones Propuestas (aqui va la tabla de pruebas desde el numero 1 hasta el 14)
+
+
+4. Explicación de las Pruebas Realizadas
+El proceso de pruebas se llevó a cabo con el objetivo de identificar deficiencias en la funcionalidad y robustez de la aplicación. A continuación, se detallan las pruebas más relevantes, destacando los errores encontrados y los aspectos técnicos a mejorar:
+
+Prueba 1: Validación de botones de navegación
+
+Descripción técnica: La prueba consistió en verificar la respuesta de los botones de navegación, como "Volver", "Seguir", "Iniciar Sesión" y "Cerrar Sesión", asegurándose de que las transiciones entre vistas fueran fluidas y no presentaran errores de navegación o respuestas inesperadas.
+Resultados: Los botones funcionaron sin errores, mostrando una navegación correcta y un flujo de usuario bien estructurado.
+Conclusión técnica: No se requieren cambios en la funcionalidad de los botones, ya que cumplen con los estándares de navegación.
+
+Prueba 2: Validación de caracteres mínimos en el inicio de sesión
+
+Descripción técnica: Se probó la entrada de caracteres insuficientes en los campos de inicio de sesión para verificar la implementación de validaciones mínimas de longitud.
+Resultados: Aunque la validación de la longitud mínima funcionó, los mensajes de error se mostraron en inglés, lo que podría afectar la experiencia de los usuarios hispanohablantes.
+Recomendación técnica: Incluir traducciones en el sistema de localización del frontend y backend para garantizar que los mensajes se presenten en el idioma correcto.
+
+Prueba 3: Validación de formato de correo
+
+Descripción técnica: Esta prueba evaluó si los correos ingresados cumplían con los formatos válidos. Se utilizaron correos con dominios incompletos o poco comunes, como "ac@gmai.co".
+Resultados: La aplicación permitió registros con correos de formato dudoso, lo que indica una validación incompleta del dominio y estructura del correo.
+Recomendación técnica: Mejorar las expresiones regulares utilizadas para validar los correos en el backend y frontend, asegurando que los dominios sean completos y reconocidos.
+
+Prueba 4: Registro de formularios vacíos en empleados y empleadores
+
+Descripción técnica: Se intentó enviar formularios sin completar los campos requeridos, verificando si la aplicación permitía la acción.
+Resultados: Se permitió el envío de formularios vacíos, y el sistema mostró un mensaje de éxito, lo cual es un comportamiento incorrecto.
+Recomendación técnica: Implementar validaciones obligatorias en el frontend para evitar el envío de formularios incompletos y validar en el backend que los datos recibidos sean completos y cumplan con los criterios mínimos.
+
+Prueba 5: Validación de entradas mínimas en campos de texto
+
+Descripción técnica: Se ingresaron datos mínimos, como un solo carácter, en campos de texto clave (ej., "Nombre", "Ciudad") para evaluar si las validaciones de longitud estaban implementadas.
+Resultados: Los campos permitieron entradas no válidas con un solo carácter, lo que puede llevar a la inserción de datos incoherentes.
+Recomendación técnica: Implementar validaciones de longitud mínima en los campos de texto en el frontend y hacer que el backend rechace datos que no cumplan con este criterio.
+
+Prueba 6: Visualización de datos en plantillas de perfil
+
+Descripción técnica: Tras registrar usuarios y empresas, se revisó si los datos se mostraban correctamente en sus respectivas plantillas de perfil.
+Resultados: Cuando los formularios se enviaban vacíos, los perfiles mostraban información incompleta o ausente.
+Recomendación técnica: Forzar la obligatoriedad de los campos de datos antes de permitir el almacenamiento y presentación en la interfaz de usuario.
+
+Prueba 7: Creación de trabajos con entradas mínimas y sin sentido
+
+Descripción técnica: Se probó la creación de trabajos ingresando datos incoherentes (ej., "Título: a, Descripción: 1, Salario: 7") para comprobar la robustez de las validaciones en el formulario de creación de trabajos.
+Resultados: El formulario permitió la creación de trabajos con datos poco claros.
+Recomendación técnica: Implementar validaciones más estrictas en los campos de título, descripción y salario para asegurar que la información tenga sentido y coherencia.
+
+Prueba 8: Funcionalidad de ver trabajos disponibles y postular
+
+Descripción técnica: Se evaluó la función de visualización de trabajos y la capacidad de postularse a ellos.
+Resultados: La funcionalidad fue correcta y mostró mensajes de advertencia cuando era necesario.
+Conclusión técnica: No se requiere ajuste en esta funcionalidad, ya que cumple con las expectativas.
+
+Prueba 9: Visualización de empleados interesados
+
+Descripción técnica: Se probó la visualización de empleados interesados en trabajos, verificando la respuesta del sistema al no encontrar postulantes.
+Resultados: El sistema mostró un mensaje básico de "no hay postulantes".
+Recomendación técnica: Mejorar el mensaje para que sea más informativo y proporcione recomendaciones de acción al usuario.
+
+Prueba 10: Gestión de credenciales y autenticación
+
+Descripción técnica: Se revisó la seguridad y el manejo de credenciales en la autenticación de usuarios.
+Resultados: Si bien la funcionalidad era operativa, se recomendó reforzar la seguridad.
+Recomendación técnica: Implementar medidas de cifrado de contraseñas y aplicar políticas de autenticación segura para proteger los datos de los usuarios.
+
+Prueba 11 a 14: Otras validaciones adicionales
+
+Descripción técnica: Se incluyeron pruebas para verificar la validación de formularios con datos mínimos, correos de formato dudoso, y la traducción de mensajes de error.
+Resultados y recomendaciones: Se encontró que las validaciones eran permisivas o mostraban mensajes en inglés.
+Recomendación técnica: Implementar validaciones más estrictas y asegurar que todos los mensajes sean presentados en el idioma correcto.
+
+
+
+5.-Tabla de Recomendaciones para Backend y Frontend (desde validaciones de campos obligatorios hasta pruebas de accesibilidad y soporte)
+![recomendaciones equipo parte 1](https://github.com/user-attachments/assets/0727d395-95ee-4155-bb0d-ae35e2dd6dc5)
+![recomendaciones equipo parte 2](https://github.com/user-attachments/assets/1ba397e1-921e-4e0d-b359-8e7183aa2ca5)
+
+6. Criterio Crítico de la Estética del Programa
+
+El diseño de la aplicación es funcional pero necesita mejoras para ser más moderno y atractivo:
+
+* Uniformidad Visual: Se debe mantener una paleta de colores y tipografía consistente.
+
+* Feedback Visual: Añadir elementos como íconos y efectos de hover para mejorar la interacción.
+
+* Accesibilidad: Implementar soporte para lectores de pantalla y opciones de contraste ajustable.
+
+* Modernización: Considerar la adopción de Material Design 3 para una apariencia actualizada.
+
+Conclusión: Mejorar la validación y la estética de la aplicación optimizará la calidad general del producto y la experiencia del usuario.
+
+------------------------------------------------------------------------------------------------------------
+
+![pruebas finales parte 1](https://github.com/user-attachments/assets/c475f962-f635-4abb-88ff-9e2b2592b50d)
+![pruebas finales parte 2](https://github.com/user-attachments/assets/e446352e-fe3b-4f90-bf2c-3129200bb0af)
+
+------------------------------------------------------------------------------------------------------------
+
+![WhatsApp Image 2024-11-15 at 14 10 59 (3)](https://github.com/user-attachments/assets/e539b288-1d09-4da8-911f-7c02515a13e0)![WhatsApp Image 2024-11-15 at 14 10 59 (2)](https://github.com/user-attachments/assets/94ef1287-f60c-46a2-8bf6-4cf278cffe83)
+![WhatsApp Image 2024-11-15 at 14 10 59 (1)](https://github.com/user-attachments/assets/e4d39bdb-5523-4125-8a89-d16390d00b45)![WhatsApp Image 2024-11-15 at 14 10 59](https://github.com/user-attachments/assets/295e3682-373f-4192-b292-3e20c29e9fe9)
+![WhatsApp Image 2024-11-15 at 14 10 58 (4)](https://github.com/user-attachments/assets/9dd949bb-2bdb-4ca5-b121-0e1686705cdc)![WhatsApp Image 2024-11-15 at 14 10 58 (3)](https://github.com/user-attachments/assets/aa1989b9-e4f1-4c93-a034-6cea8e2bd9c8)
+![WhatsApp Image 2024-11-15 at 14 10 58 (2)](https://github.com/user-attachments/assets/bc690d73-b201-4d45-ac18-f6ab85221bf9)![WhatsApp Image 2024-11-15 at 14 10 58 (1)](https://github.com/user-attachments/assets/1307baa5-2af2-423a-a578-4e20e6b8c12a)
+![WhatsApp Image 2024-11-15 at 14 10 58](https://github.com/user-attachments/assets/f809b852-494d-41ea-b221-7eee0ed34907)![WhatsApp Image 2024-11-15 at 14 16 40](https://github.com/user-attachments/assets/89381b16-fe00-46fd-bd69-6390951dd617)
+
