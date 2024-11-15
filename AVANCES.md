@@ -150,8 +150,8 @@ Siguiendo un enfoque colaborativo, el tester se encargó de realizar las pruebas
 
 Se renombró la vista activity_signup_form.xml a activity_register_form.xml para mejorar la claridad en la estructura de archivos del proyecto.
 Modificación del flujo de registro: Ahora, el registro requiere únicamente un correo electrónico y una contraseña, acompañado de un radio button para seleccionar si se registra como usuario o empresa:
-* Registro de empresa: Si el usuario selecciona "Empresa", el sistema guardará el correo y la clave en la base de datos, redirigiendo a una vista de información adicional específica para empresas. Una vez completados los datos, se almacenan en la base de datos, asociados al correo y la clave iniciales.
-* Registro de usuario: En el caso de seleccionar "Usuario", el sistema redirige a una vista de llenado de información personal para el usuario. Los datos se almacenan con el correo y la clave ingresados inicialmente.
+1. Registro de empresa: Si el usuario selecciona "Empresa", el sistema guardará el correo y la clave en la base de datos, redirigiendo a una vista de información adicional específica para empresas. Una vez completados los datos, se almacenan en la base de datos, asociados al correo y la clave iniciales.
+1. Registro de usuario: En el caso de seleccionar "Usuario", el sistema redirige a una vista de llenado de información personal para el usuario. Los datos se almacenan con el correo y la clave ingresados inicialmente.
 
 --------------------------------------------------------
 
