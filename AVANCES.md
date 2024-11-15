@@ -224,3 +224,27 @@ Las empresas ahora tienen la capacidad de aceptar o rechazar postulaciones de lo
 * Se desarrollaron vistas específicas para gestionar esta interacción:
 1. Vista para usuarios: Donde pueden revisar el estado de sus postulaciones.
 2. Vista para empresas: Desde donde se gestionan las postulaciones y se toman decisiones.
+
+--------------------------------------------------------------------------------------------
+
+A continuación dejaremos imágenes de la aplicación finalizada.
+
+![image](https://github.com/user-attachments/assets/0b6df4b9-5d34-4743-a261-e54ffef807dc)
+
+![image](https://github.com/user-attachments/assets/98ca1518-541b-44a0-8049-b5b5568c6942)
+
+![image](https://github.com/user-attachments/assets/290473a1-30f7-4027-9aec-d9407c0ce6e2)
+
+![image](https://github.com/user-attachments/assets/6850d366-2419-4aba-a8c9-f1f6f7ef5893)
+
+![image](https://github.com/user-attachments/assets/54944972-979b-489f-8dc8-f174aaad4a48)
+
+![image](https://github.com/user-attachments/assets/08a63add-2903-48b3-89e8-2e4a3f27893e)
+
+![image](https://github.com/user-attachments/assets/830b4b4d-ac4a-4ce2-9f75-b30cac9147d0)
+
+![image](https://github.com/user-attachments/assets/a82e95db-c262-4d60-8bdb-1122f9c40bed)
+
+![image](https://github.com/user-attachments/assets/ca325ad5-c829-4ecf-956c-547ab6f6c30c)
+
+![image](https://github.com/user-attachments/assets/ef45e519-61e2-4cdf-9533-101afdc8ea37)
