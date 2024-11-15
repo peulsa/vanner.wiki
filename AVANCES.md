@@ -1,5 +1,5 @@
 # Fecha: 09/10/2024
-## VERSIÓN 1.1
+## VERSIÓN 0.1
 
 ### Menú de Inicio y Registro (Frontend- F.z)
 
@@ -11,7 +11,7 @@ El diseño de la interfaz y los colores actuales son temporales y se mantendrán
 
 -----------------------------------------------
 # Fecha: 13/10/2024
-## VERSIÓN 1.2
+## VERSIÓN 0.2
 
 ### Perfiles de Usuarios y Empleadores (Frontend - F.Z)
 
@@ -22,7 +22,7 @@ El siguiente paso será agregar una paleta de colores más atractiva, efectos vi
 
 -----------------------------------------------
 # Fecha: 16/10/2024
-## VERSIÓN 1.3
+## VERSIÓN 0.3
 
 ### Perfiles y Navegación (Frontend - F.Z)
 
@@ -35,7 +35,7 @@ El próximo paso será ajustar los formularios, asegurando que se alineen correc
 
 -----------------------------------------------
 # Fecha: 17/10/2024
-## VERSIÓN 1.4
+## VERSIÓN 0.4
 
 ### Integración de Firebase (Backend- F.C)
 
@@ -58,7 +58,7 @@ Entre los ajustes realizados, se logró corregir el botón de registro como trab
 
 -----------------------------------------------
 # Fecha: 20/10/2024
-## VERSIÓN 1.5
+## VERSIÓN 0.5
 
 ### Registro, Login y Navegación (Frontend - F.Z)
 
@@ -74,7 +74,7 @@ Adicionalmente, se está trabajando en la sección de login y registro del inici
 
 -----------------------------------------------
 # Fecha: 21/10/2024
-## Versión: 1.5
+## Versión: 0.6
 
 ### Colaboración del Líder del Proyecto - J.O
 
@@ -93,8 +93,9 @@ El informe, junto con las capturas de pantalla, se adjuntó en un archivo RAR pa
 Los datos del informe se encuentran en el partado de QA TESTER --> https://github.com/peulsa/vanner/wiki/QA-TESTER
 
 --------------------------------------------------------
+
 # Fecha: 22/10/2024
-## VERSIÓN 1.6
+## VERSIÓN 0.7
 
 ### Interfaz de Usuario (Frontend - F.Z )
 
@@ -102,7 +103,7 @@ Hoy se realizaron mejoras significativas en la interfaz de usuario de la aplicac
 
 Como próximo paso, se agregará una opción de registro específica para administradores en la parte de registro, y se trabajará en la creación de tres perfiles diferenciados: uno para persona, uno para empresa, y uno para administrador.
 
-## VERSIÓN 1.7
+## VERSIÓN 0.8
 
 ### Validación (Backend - F.C )
 
@@ -114,28 +115,28 @@ Para las pruebas, se ha añadido un usuario de prueba en Firebase para verificar
 
 --------------------------------------------------------
 # Fecha: 23/10/2024
-## VERSIÓN 1.7
+## VERSIÓN 0.9
 ### Implementación de Botones de Volver y Registro para Empleadores y Administradores (Líder - J.O)
 
 El líder del equipo brindó apoyo al backend en la implementación y ajuste de funcionalidades clave relacionadas con los botones de la aplicación. Se dejó completamente operativa la funcionalidad de los botones de volver en todas las secciones y se hicieron funcionales los botones de registro para empleadores y administradores. Además, se implementaron las funciones específicas asociadas a los botones en el registro de administrador, asegurando su correcto funcionamiento.
 
 --------------------------------------------------------
 # Fecha: 24/10/2024
-## VERSIÓN 1.8
+## VERSIÓN 0.10
 ### Mejoras en interfaz de registro para usuarios, empresas, y administradores (Lider - J.O y Backend - F.C )
 
 Se realizaron mejoras significativas en la interfaz de registro para usuarios, empresas, y administradores, logrando una experiencia más intuitiva y funcional. A continuación, los detalles de los cambios implementados:
 
-Funcionalidad de Registro: Ahora, los usuarios, empresas y administradores pueden registrarse y guardar sus datos en la base de datos de manera exitosa. Esta función fue validada para asegurar el registro adecuado y la integridad de los datos en cada perfil.
+1. Funcionalidad de Registro: Ahora, los usuarios, empresas y administradores pueden registrarse y guardar sus datos en la base de datos de manera exitosa. Esta función fue validada para asegurar el registro adecuado y la integridad de los datos en cada perfil.
 
-Inicio de Sesión Diferenciado: Se implementó el inicio de sesión personalizado según el tipo de usuario (usuario, empresa o administrador), permitiendo un acceso segmentado a cada sección de la aplicación.
+2. Inicio de Sesión Diferenciado: Se implementó el inicio de sesión personalizado según el tipo de usuario (usuario, empresa o administrador), permitiendo un acceso segmentado a cada sección de la aplicación.
 
-Validadores de Botones de Avance: En las vistas de usuario, empresa y administrador, se añadieron validaciones de correo electrónico a los botones de avance, de modo que para progresar, el usuario debe ingresar un correo electrónico válido. Esto garantiza que solo información correctamente estructurada sea aceptada, mejorando la calidad de los datos.
+3. Validadores de Botones de Avance: En las vistas de usuario, empresa y administrador, se añadieron validaciones de correo electrónico a los botones de avance, de modo que para progresar, el usuario debe ingresar un correo electrónico válido. Esto garantiza que solo información correctamente estructurada sea aceptada, mejorando la calidad de los datos.
 
 --------------------------------------------------------
 
 # Fecha: 25/10/2024
-## VERSIÓN 1.8
+## VERSIÓN 0.11
 ### Pruebas y Análisis (QA Tester - J.V)
 
 En la fecha de hoy, se llevó a cabo un testeo exhaustivo del programa en el que se validaron sus funcionalidades y se revisaron aspectos de diseño y experiencia de usuario. Para complementar el proceso, se adjunta un informe detallado junto con imágenes del programa en ejecución.
@@ -144,7 +145,7 @@ Siguiendo un enfoque colaborativo, el tester se encargó de realizar las pruebas
 
 --------------------------------------------------------
 # Fecha: 04/11/2024
-## VERSIÓN 1.9
+## VERSIÓN 0.12
 ### Cambio en nombres y vistas (LIDER - J.O)
 
 Se renombró la vista activity_signup_form.xml a activity_register_form.xml para mejorar la claridad en la estructura de archivos del proyecto.
@@ -155,11 +156,12 @@ Modificación del flujo de registro: Ahora, el registro requiere únicamente un 
 --------------------------------------------------------
 
 # Fecha: 05/11/2024
-## VERSIÓN 1.9
+## VERSIÓN 0.13
 ### Cambio de roles en el equipo (LIDER - J.O)
 
 Tras la renuncia del miembro encargado de Front-End, el líder del proyecto asumió temporalmente las tareas de codificación. 
 J.O. asumió el rol de Back-End, mientras que F.C. tomó el cargo de Front-End, permitiendo una adecuada redistribución de tareas.
+
 Mejoras en las vistas de perfil:
 * Vista de perfil de usuario: Ahora, al iniciar sesión como usuario, se cargan los datos guardados previamente, lo que permite que las empresas visualicen el perfil del usuario para evaluar posibles contrataciones.
 Vista de perfil de empresa: Aunque aún no se cargan datos visualmente, se han implementado mejoras para que los datos se guarden correctamente en la base de datos.
@@ -168,20 +170,57 @@ Vista de perfil de empresa: Aunque aún no se cargan datos visualmente, se han i
 --------------------------------------------------------
 
 # Fecha: 06/11/2024
-## VERSIÓN 1.9
+## VERSIÓN 0.14
 ### Mejoras en vistas de perfil y lógica interna (LIDER - J.O)
 
 Se realizaron ajustes en las vistas de perfil para usuarios, empresas y administradores, así como en la lógica interna del sistema. Ahora, al iniciar sesión, cada perfil (usuario, empresa o administrador) puede cargar su información (nombre, correo y cargo) con precisión.
 
 Creación de clases estructurales: Se implementaron clases necesarias para el manejo de datos a lo largo del proyecto, mejorando la modularidad y escalabilidad del código.
 
-Evolución de la base de datos:
-* Primera versión: Contenía solo información de usuarios.
-* Segunda versión: Se incluyeron datos para usuarios y empresas.
-* Tercera versión: Se expandió para admitir usuarios, empresas y administradores, con cada uno gestionando su información relevante.
+* Evolución de la base de datos:
+1. Primera versión: Contenía solo información de usuarios.
+2. Segunda versión: Se incluyeron datos para usuarios y empresas.
+3. Tercera versión: Se expandió para admitir usuarios, empresas y administradores, con cada uno gestionando su información relevante.
 
-Funcionalidad diferenciada de inicio de sesión: 
+* Funcionalidad diferenciada de inicio de sesión: 
 El sistema ahora identifica el tipo de perfil (usuario, empresa o administrador) en el momento del inicio de sesión y despliega una tarjeta de presentación con los datos más relevantes de cada tipo de usuario.
 
-Interacciones entre usuarios y empresas: 
+* Interacciones entre usuarios y empresas: 
 El sistema permite que las empresas vean perfiles de usuarios para evaluar contrataciones y los usuarios puedan acceder a ofertas de trabajo publicadas por empresas. En el apartado de administrador, se están puliendo detalles para mejorar la experiencia y funcionalidad.
+
+--------------------------------------------------------
+
+# Fecha: 15/11/2024
+## VERSIÓN 0.15
+### Mejoras en vistas de perfil y lógica interna (LIDER - J.O)
+
+Mejoras y creación de vistas:
+
+* Se crearon dos vistas adicionales para el administrador:
+Gestión de usuarios: Permite al administrador visualizar, modificar y eliminar usuarios.
+Gestión de empresas: Ofrece la misma funcionalidad de visualización, modificación y eliminación, pero aplicada a empresas.
+Funcionalidad para usuarios:
+
+* Se implementó una vista donde los usuarios pueden postular a trabajos publicados por las empresas.
+* Se añadió un campo en los perfiles de usuario denominado “Postulaciones”, que almacena información relevante del usuario como:
+1. Nombre.
+2. Título del trabajo al que postula.
+3. Sección "Sobre mí".
+4. Edad.
+
+* Esta información es accesible para las empresas al revisar las postulaciones.
+Funcionalidad para empresas:
+
+1. Se creó una vista para que las empresas puedan crear oportunidades de trabajo y ver los usuarios disponibles para cada oferta.
+2. Se añadió un campo en los perfiles de las empresas denominado “Trabajos”, que almacena:
+3. Título del trabajo.
+4. Número de interesados.
+Salario.
+5. Los usuarios pueden visualizar estas oportunidades y postular a las mismas.
+6. Interacción entre usuarios y empresas:
+
+Las empresas ahora tienen la capacidad de aceptar o rechazar postulaciones de los trabajadores.
+
+* Se desarrollaron vistas específicas para gestionar esta interacción:
+1. Vista para usuarios: Donde pueden revisar el estado de sus postulaciones.
+2. Vista para empresas: Desde donde se gestionan las postulaciones y se toman decisiones.
