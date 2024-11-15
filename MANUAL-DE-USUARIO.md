@@ -1,91 +1,98 @@
-# Bienvenido a Vanner
+# **Manual de Usuario - Sistema de Gestión de Usuarios, Empresas y Administradores**  
+### **Versión: 1.7 | Fecha: 07/11/2024**  
 
-### Especificaciones Mínimas para Ejecutar el Programa en un Dispositivo Móvil:
+---
 
--Sistema Operativo: Android 8.0 (Oreo) o superior
+## **1. Objetivo del Programa**  
+El sistema busca facilitar la interacción entre empresas y usuarios mediante un proceso eficiente de registro, postulación a trabajos y gestión administrativa. Permite a los usuarios encontrar oportunidades laborales, a las empresas gestionar postulaciones y a los administradores supervisar y organizar la información.
 
--Memoria RAM: 2 GB o más
+---
 
--Espacio de almacenamiento disponible: 100 MB
+## **2. Especificaciones Mínimas**  
+- **Dispositivo**: Smartphone con sistema operativo Android.  
+- **Versión de Android**: 7.0 (Nougat) o superior.  
+- **Resolución de Pantalla**: 720 x 1280 píxeles o superior.  
+- **Conexión a Internet**: Requerida para la sincronización de datos con Firebase.  
+- **Espacio de Almacenamiento**: Al menos 100 MB libres.  
 
--Conexión a Internet: Necesaria para el registro, inicio de sesión y sincronización de datos (Firebase)
+---
 
--Resolución de pantalla mínima: 720 x 1280 píxeles
+## **3. Opciones del Sistema**  
 
--Procesador: 1.4 GHz Quad-Core o superior
+### **Pantalla de Inicio**  
+1. **Registro**:  
+   - Selecciona si deseas registrarte como **usuario** o **empresa** mediante un *radio button*.  
+   - Ingresa tu correo y clave. Según tu selección:  
+     - **Usuario**: Se redirige a una pantalla para completar el perfil con datos personales importantes como nombre, edad y "Sobre mí".  
+     - **Empresa**: Se redirige a una pantalla para completar la información de la empresa como nombre, dirección y descripción de la actividad empresarial.  
+2. **Login**:  
+   - Ingresa las credenciales registradas previamente para acceder a tu perfil correspondiente (usuario, empresa o administrador).  
+   - El sistema valida las credenciales utilizando Firebase.  
 
+### **Funciones Principales**  
 
-## 1. Introducción
-TinderEmpleosApp es una aplicación diseñada para conectar empleadores y empleados de forma rápida y eficiente. Los usuarios pueden registrarse, iniciar sesión, crear perfiles, y explorar oportunidades de empleo y perfiles de empresas.
+#### **Para Usuarios**  
+- Completar el perfil con información personal.  
+- Explorar oportunidades laborales publicadas por empresas.  
+- Postular a trabajos directamente desde la aplicación.  
+- Visualizar el estado de las postulaciones (aceptado/rechazado).  
 
-## 2. Pantalla de Inicio de Sesión
-Ruta: LoginActivity - activity_login.xml
-Descripción: Al iniciar la aplicación, el usuario encontrará la pantalla de inicio de sesión. Aquí debe ingresar sus credenciales (correo y contraseña) para acceder a su cuenta. Si no tiene una cuenta, puede registrarse desde esta pantalla.
-Opciones:
-Iniciar sesión: Ingresa al sistema con credenciales válidas.
-Registrar cuenta: Redirige al formulario de registro.
-## 3. Registro de Usuarios
-Ruta: RegistrarFormActivity - activity_registrer_form.xml
-Descripción: Esta pantalla permite a nuevos usuarios crear una cuenta proporcionando la información requerida (nombre, correo electrónico, contraseña, etc.).
-Opciones:
-Registrar: Completa el proceso y redirige al perfil o a la pantalla principal.
-## 4. Pantalla Principal
-Ruta: MainActivity - activity_main.xml
-Descripción: La pantalla principal de la aplicación ofrece opciones para navegar entre diferentes secciones, como búsqueda de empleo y perfiles de empresas o usuarios.
-## 5. Perfil de Usuario
-Ruta: UserProfileActivity - activity_user_profile.xml
-Descripción: Muestra la información personal del usuario (nombre, ocupación, foto de perfil, etc.) que puede ver y editar. Este perfil es visible para empleadores y muestra las habilidades y experiencia del usuario.
-Opciones:
-Editar perfil: Permite modificar la información de usuario.
-## 6. Perfil de Empresa
-Ruta: CompanyProfileActivity y CompanyInfoActivity - activity_company_profile.xml, activity_company_info_profile.xml
-Descripción: Estas pantallas muestran el perfil de una empresa con información relevante (nombre, ubicación, descripción, vacantes abiertas, etc.). Es una vista para empleados y permite a los empleadores gestionar su perfil.
-Opciones:
-Editar perfil de empresa: Solo para empleadores, les permite actualizar su información.
-## 7. Administración de Perfiles
-Ruta: AdminProfileActivity, AdminCreateAdminActivity - activity_admin_profile.xml, activity_admin_create_admin.xml
-Descripción: La funcionalidad administrativa permite a los administradores gestionar cuentas, crear otros perfiles administrativos, y supervisar el contenido de la aplicación.
-Opciones:
-Crear nuevo administrador: Redirige a un formulario para registrar un nuevo administrador.
-Editar perfil de administrador: Modifica los datos del administrador.
-## 8. Visualización de Listados
-Ruta: UserListActivity - activity_user_list.xml
-Descripción: Una lista de usuarios o empresas disponibles, dependiendo de si se trata de una búsqueda de empleo o de reclutamiento.
-Opciones:
-Ver perfil: Permite ver detalles de los perfiles listados.
-## 9. Otras Funcionalidades
-Notificaciones: La aplicación puede mostrar notificaciones para informar sobre solicitudes de empleo, mensajes, y otras actividades relevantes.
-Configuración: Los usuarios pueden acceder a la configuración para ajustar preferencias y cerrar sesión.
-## 10. Cierre de Sesión
-Opción: Desde cualquier pantalla principal o de perfil, los usuarios pueden cerrar sesión y regresar a la pantalla de inicio de sesión para finalizar la sesión de forma segura.
+#### **Para Empresas**  
+- Completar el perfil con información comercial.  
+- Crear oportunidades laborales especificando título, salario e interesados.  
+- Visualizar postulantes a sus ofertas de trabajo.  
+- Aceptar o rechazar postulaciones directamente desde la aplicación.  
 
-------------------------------------------------------
+#### **Para Administradores**  
+- Gestionar usuarios y empresas mediante funciones CRUD (crear, leer, actualizar y eliminar).  
+- Visualizar listas de usuarios y empresas registrados.  
+- Crear nuevos administradores desde la interfaz correspondiente.  
 
-![image](https://github.com/user-attachments/assets/8dd419dc-72ee-4cae-8613-8cb9d8c31fe0)
+---
 
+## **4. Secuencia de Pantallas**  
 
+1. **Inicio de Sesión o Registro**: Elige entre registrarte o iniciar sesión.  
+2. **Vista de Registro**:  
+   - Selecciona el tipo de cuenta: usuario o empresa.  
+   - Completa los datos iniciales (correo y contraseña).  
+   - Según el tipo seleccionado, redirige a la pantalla correspondiente para completar el perfil.  
+3. **Vista de Perfil**:  
+   - **Usuario**: Muestra información personal y permite gestionar postulaciones.  
+   - **Empresa**: Muestra información comercial y permite gestionar trabajos publicados.  
+   - **Administrador**: Permite visualizar listas de usuarios y empresas y realizar funciones CRUD.  
+4. **Vista de Postulaciones**:  
+   - **Para usuarios**: Visualiza los trabajos postulados y su estado.  
+   - **Para empresas**: Gestiona postulaciones aceptando o rechazando trabajadores.  
 
-![image](https://github.com/user-attachments/assets/bbfb554e-fc04-43de-9255-a6be31587b62)
+---
 
+## **5. Pasos para Utilizar el Sistema**  
 
+### **Registro**  
+1. Abre la aplicación y selecciona "Registrarse".  
+2. Elige si eres **Usuario** o **Empresa**.  
+3. Completa tu correo y contraseña.  
+4. Llena los datos adicionales en la pantalla correspondiente y guarda los cambios.  
 
-![image](https://github.com/user-attachments/assets/c50c277d-3950-4706-89aa-bf33faca3e09)
+### **Inicio de Sesión**  
+1. Abre la aplicación y selecciona "Iniciar Sesión".  
+2. Ingresa tu correo y contraseña registrados.  
+3. Accede a tu perfil.  
 
+### **Gestión de Postulaciones y Trabajos**  
+- **Usuario**: Navega por las ofertas laborales, selecciona un trabajo y postúlate.  
+- **Empresa**: Publica una vacante desde tu perfil y revisa las postulaciones recibidas.  
 
+---
 
-![image](https://github.com/user-attachments/assets/0ebbf752-465a-4ebb-87c0-0cbcd5850cc5)
+## **6. Capturas de Pantalla**  
+*(Insertar pantallazos de cada vista: inicio, registro, perfiles, y gestión de postulaciones/trabajos)*  
 
+---
 
+## **7. Consideraciones Finales**  
+- **Privacidad**: La información se almacena de forma segura en Firebase.  
+- **Soporte Técnico**: En caso de problemas, contacta al equipo de desarrollo.  
 
-
-![image](https://github.com/user-attachments/assets/4e0bd33c-1520-4749-93ec-c0cc9710b96f)
-
-
-
-
-![image](https://github.com/user-attachments/assets/debe91ee-e62b-449c-be55-1489cf0b405b)
-
-
-
-![image](https://github.com/user-attachments/assets/03876fb9-249e-4138-95f3-62a935d5aa34)
-
+--- 
