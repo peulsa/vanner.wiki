@@ -3,7 +3,7 @@
 ## Evaluación #1
 
 Fecha: 21 de octubre del 2024
-Versión probada: vs.4
+Versión probada: 0.4
 Plataforma: Android
 
 ### Resumen:
@@ -65,7 +65,7 @@ mejorar considerablemente la experiencia general, haciéndola más atractiva e i
 ## Evaluación #2
 
 Fecha: 25 de octubre del 2024 
-Versión probada: vs.8
+Versión probada: 0.8
 Plataforma: Android 
 
 ## Introducción: 
@@ -407,7 +407,7 @@ A continuación, se adjuntan los pantallazos del programa obtenidos y revisados 
 ## Evaluación #3
 
 Fecha: 08 de noviembre del 2024 
-Versión probada: vs.9
+Versión probada: 0.10
 Plataforma: Android 
 
 ## 1. Introducción
@@ -508,7 +508,7 @@ Conclusión: La aplicación presenta una estructura funcional adecuada, pero mej
 ## Evaluación #4
 
 Fecha: 15 de noviembre del 2024 
-Versión probada: vs.0.12
+Versión probada: 0.12
 Plataforma: Android 
 
 Informe de QA para la Aplicación 'Tinder de Empleos'
@@ -593,6 +593,7 @@ Recomendación técnica: Implementar validaciones más estrictas y asegurar que 
 
 
 5.-Tabla de Recomendaciones para Backend y Frontend (desde validaciones de campos obligatorios hasta pruebas de accesibilidad y soporte)
+
 ![recomendaciones equipo parte 1](https://github.com/user-attachments/assets/0727d395-95ee-4155-bb0d-ae35e2dd6dc5)
 ![recomendaciones equipo parte 2](https://github.com/user-attachments/assets/1ba397e1-921e-4e0d-b359-8e7183aa2ca5)
 
