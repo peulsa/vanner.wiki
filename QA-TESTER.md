@@ -624,3 +624,110 @@ Conclusión: Mejorar la validación y la estética de la aplicación optimizará
 ![WhatsApp Image 2024-11-15 at 14 10 58 (2)](https://github.com/user-attachments/assets/bc690d73-b201-4d45-ac18-f6ab85221bf9)![WhatsApp Image 2024-11-15 at 14 10 58 (1)](https://github.com/user-attachments/assets/1307baa5-2af2-423a-a578-4e20e6b8c12a)
 ![WhatsApp Image 2024-11-15 at 14 10 58](https://github.com/user-attachments/assets/f809b852-494d-41ea-b221-7eee0ed34907)![WhatsApp Image 2024-11-15 at 14 16 40](https://github.com/user-attachments/assets/89381b16-fe00-46fd-bd69-6390951dd617)
 
+-------------------------------------------------------------------------------------------------------------
+
+# Informe QA #5
+
+## Introducción  
+El presente informe evalúa la funcionalidad, diseño y resultados de las pruebas realizadas a la aplicación **"VÁNER"**. Esta aplicación facilita la conexión entre empleadores y postulantes mediante una interfaz accesible e intuitiva. Las pruebas incluyen validación de datos, funcionalidad y usabilidad, documentando errores y soluciones propuestas.
+
+---
+
+## Tabla 1: Pruebas Realizadas  
+
+| **ID** | **Funcionalidad probada**               | **Resultado esperado**                   | **Resultado obtenido**                     | **Estado**  |  
+|--------|-----------------------------------------|------------------------------------------|--------------------------------------------|-------------|  
+| 01     | Registro de usuario                     | Usuario registrado exitosamente          | Correcto                                   | Aprobado    |  
+| 02     | Registro de empresa                     | Empresa registrada con datos completos   | Correcto                                   | Aprobado    |  
+| 03     | Inicio de sesión                        | Acceso con credenciales correctas        | Correcto                                   | Aprobado    |  
+| 04     | Validación de campos vacíos             | Mensaje de error al intentar continuar   | Correcto                                   | Aprobado    |  
+| 05     | Función del botón "Modo Oscuro"         | Cambio entre modo oscuro y claro         | Contrast issues en algunos botones         | En Proceso  |  
+| 06     | Registro de administrador               | Datos guardados correctamente            | Correcto                                   | Aprobado    |  
+| 07     | Publicación de vacantes por empresas    | Vacantes visibles para usuarios          | Correcto                                   | Aprobado    |  
+| 08     | Postulación de usuarios a vacantes      | Datos de postulaciones actualizados      | Correcto                                   | Aprobado    |  
+| 09     | Validación de correo en el registro     | Error al ingresar un correo no válido    | Correcto                                   | Aprobado    |  
+| 10     | Manejo de errores en campos obligatorios| Mensajes de error mostrados correctamente| Mensajes no consistentes en algunas vistas | En Proceso  |  
+
+
+![tabla pruebas](https://github.com/user-attachments/assets/a89c1a38-bf91-4c92-9687-5ecd9f2807b5)
+![pruebas pt2](https://github.com/user-attachments/assets/53f240f6-1d9e-4f15-801a-567aa4e84c0c)
+
+
+
+---
+
+## Evaluación de las Pruebas  
+
+### 1. Variedad de Pruebas  
+Se llevaron a cabo más de 10 pruebas funcionales y de usabilidad, incluyendo casos extremos. Esto garantiza una cobertura amplia de escenarios comunes y excepcionales.
+
+### 2. Documentación de Resultados  
+Cada prueba fue documentada con los siguientes detalles:  
+- **Pasos realizados**  
+- **Resultado esperado**  
+- **Resultado obtenido**  
+- **Estado final**  
+
+### 3. Registro de Errores y Soluciones  
+Los errores identificados fueron descritos minuciosamente, junto con sus soluciones técnicas recomendadas. Este enfoque facilita una corrección eficiente.
+
+---
+
+## Análisis Estético  
+
+### Puntos destacados:  
+- **Modo Oscuro:** Implementado, pero presenta problemas de contraste en algunos botones, afectando la experiencia del usuario.  
+- **Botones y Mensajes:** Ausencia de indicadores visuales en ciertas interacciones, como confirmaciones de éxito o errores.  
+- **Espaciado y Alineación:** Algunas pantallas tienen espaciado inconsistente, disminuyendo la estética visual.  
+
+---
+
+## Tabla 2: Recomendaciones por Áreas  
+![tabla de cosas por cambiar](https://github.com/user-attachments/assets/0207a6aa-ad2d-46ba-8b78-caa72df4989e)
+
+| **Área**          | **Recomendación**                                                                 |  
+|--------------------|-----------------------------------------------------------------------------------|  
+| Modo Oscuro        | Ajustar el contraste de botones y textos para mejorar la accesibilidad visual.    |  
+| Validación de datos| Incluir validadores consistentes en todos los formularios.                        |  
+| Diseño Visual      | Revisar el espaciado entre elementos y alinear correctamente los textos y botones.|  
+| Mensajes Visuales  | Añadir confirmaciones de éxito y alertas de error más visibles.                   |  
+
+---
+
+## Conclusión  
+La aplicación **"VÁNER"** ha mostrado avances significativos en funcionalidad y diseño. Sin embargo, existen áreas que requieren mejoras:  
+
+1. Validación y mensajes de error más consistentes.  
+2. Ajustes visuales en el modo oscuro y alineación de elementos.  
+3. Mejor manejo de datos para experiencias más fluidas.  
+
+Se recomienda priorizar estas mejoras en las próximas versiones para garantizar una experiencia robusta y atractiva para los usuarios.  
+
+
+![1](https://github.com/user-attachments/assets/46ba6b42-6d5b-47f0-86aa-38e0150e1dd2)
+![2](https://github.com/user-attachments/assets/93aeb6ef-915c-4433-b70b-bc46a2c5b09b)
+![3](https://github.com/user-attachments/assets/a92c3adb-5797-4fd7-a045-63c660022a78)
+![4](https://github.com/user-attachments/assets/1e1adf10-753a-43d7-84a1-8e8cff5f049c)
+![5](https://github.com/user-attachments/assets/ee6237ad-116c-420b-b869-28967259f8d9)
+![6](https://github.com/user-attachments/assets/bdb843c6-d91b-4b17-9f71-a0b62f0fa6d6)
+![7](https://github.com/user-attachments/assets/12bb9ee7-e1e9-4ee9-b0f2-7e71fa1f0086)
+![8](https://github.com/user-attachments/assets/1d796d3d-ba40-4997-890e-9406c4754f4f)
+![9](https://github.com/user-attachments/assets/cc242289-788f-44e7-a5da-934926387758)
+![10](https://github.com/user-attachments/assets/b89d60ea-0e09-4cdd-91e2-115ecc98bffd)
+![11](https://github.com/user-attachments/assets/d5d7289b-36d0-4b89-a9ce-5c558d1ddae0)
+![12](https://github.com/user-attachments/assets/451d6f5a-fa5f-4955-af3f-293519a9e470)
+![13](https://github.com/user-attachments/assets/ee125c5b-b08d-4e8d-b040-0087f16192ca)
+![14](https://github.com/user-attachments/assets/f18ab515-15d1-41ee-8f19-4f629351ca67)
+![15](https://github.com/user-attachments/assets/f7d55450-6756-4e6f-81dd-62f2ed725dfd)
+![16](https://github.com/user-attachments/assets/0864ec12-5eac-4941-88e8-8d6fd23010f9)
+![17](https://github.com/user-attachments/assets/feb844c4-c73c-467b-862d-56d431c8b775)
+![18](https://github.com/user-attachments/assets/611f8596-3b04-4f35-840e-2eac8fbf682d)
+![19](https://github.com/user-attachments/assets/d151ac59-7288-4836-9200-8d36ec9a8c86)
+![20](https://github.com/user-attachments/assets/b2da0f04-77c0-43b1-8589-32cf8be6a7e9)
+![21](https://github.com/user-attachments/assets/28c1ded3-9e13-4c06-9400-14563be4ec3d)
+![22](https://github.com/user-attachments/assets/da7604e7-a6ad-44ba-a724-dd3377d51469)
+![23](https://github.com/user-attachments/assets/f7a18aec-6bd9-4584-8d5d-32b108084275)
+![24](https://github.com/user-attachments/assets/5a55ff64-10f2-4560-b58c-c8047abd633d)
+![25](https://github.com/user-attachments/assets/c57dc377-da6d-4b41-9cf7-dd1a96e11437)
+![26](https://github.com/user-attachments/assets/a8025ee1-3a7a-4808-b3d7-e8d576f31379)
+
