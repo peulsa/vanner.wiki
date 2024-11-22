@@ -248,3 +248,32 @@ A continuación dejaremos imágenes de la aplicación finalizada.
 ![image](https://github.com/user-attachments/assets/ca325ad5-c829-4ecf-956c-547ab6f6c30c)
 
 ![image](https://github.com/user-attachments/assets/ef45e519-61e2-4cdf-9533-101afdc8ea37)
+------------------------------------------------------------------------------------------
+# Avances del Proyecto "VÁNER"  22/11/2024
+
+## Implementaciones Recientes  
+
+### 1. **Integración de Firebase Storage**  
+- Se implementó **Firebase Storage** proporcionado por el profesor para permitir la carga y almacenamiento de imágenes.  
+- **Usuarios y Empresas** ahora pueden subir sus imágenes de perfil directamente a la plataforma.  
+
+### 2. **Actualización de Activities de Perfiles**  
+- **Usuarios y Administradores**:  
+  - Los **activities** de los perfiles fueron modificados para incorporar las funciones de carga y visualización de imágenes.  
+  - Ahora cada usuario puede acceder y gestionar su imagen de perfil directamente desde su interfaz.  
+
+- **Empresas**:  
+  - Se añadió soporte para que cada empresa pueda subir y visualizar su imagen corporativa.  
+  - Esto mejora la personalización y visibilidad de las empresas dentro de la aplicación.  
+
+---
+
+## Impacto de los Avances  
+1. **Mejora de la Experiencia de Usuario**:  
+   - Los perfiles ahora son más personalizados, incrementando el atractivo visual y la interacción en la plataforma.  
+
+2. **Funcionalidad Extendida**:  
+   - Tanto empresas como usuarios tienen una gestión más robusta y sencilla de sus recursos visuales.  
+
+3. **Preparación para Futuras Implementaciones**:  
+   - La integración de imágenes abre nuevas posibilidades para personalizar aún más la aplicación en futuras versiones.  
