@@ -277,3 +277,14 @@ A continuación dejaremos imágenes de la aplicación finalizada.
 
 3. **Preparación para Futuras Implementaciones**:  
    - La integración de imágenes abre nuevas posibilidades para personalizar aún más la aplicación en futuras versiones.  
+----------------------------------------------------------------------------------------------
+
+# Avances del Proyecto "VÁNER"  28/11/2024
+
+## Implementaciones Recientes  
+
+### Mensajería de Trabajos aceptados o rechazados:
+
+    
+Hemos desarrollado una funcionalidad de mensajeria para los postulantes. Este sistema permite a los usuarios visualizar en una vista centralizada los estados de sus postulaciones a trabajos, ya sea que hayan sido aceptados o rechazados.
+
