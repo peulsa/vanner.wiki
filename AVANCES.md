@@ -286,5 +286,5 @@ A continuación dejaremos imágenes de la aplicación finalizada.
 ### Mensajería de Trabajos aceptados o rechazados:
 
     
-Hemos desarrollado una funcionalidad de mensajeria para los postulantes. Este sistema permite a los usuarios visualizar en una vista centralizada los estados de sus postulaciones a trabajos, ya sea que hayan sido aceptados o rechazados.
+Hemos desarrollado una funcionalidad de mensajeria para los postulantes. Este sistema permite a los usuarios visualizar en una vista centralizada las respuestas a sus postulaciones de trabajos, ya sea que hayan sido aceptados o rechazados.
 
