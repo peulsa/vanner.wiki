@@ -519,6 +519,7 @@ Este informe tiene como objetivo documentar las pruebas realizadas en la aplicac
 Se llevaron a cabo pruebas detalladas para validar la funcionalidad de botones, la gestión de formularios, la autenticación de usuarios y la integridad de los datos almacenados. Las pruebas también incluyeron la verificación de mensajes de error, validaciones de campos, y nuevas funcionalidades de creación y visualización de trabajos.
 
 3. Tabla de Pruebas Realizadas, Errores y Soluciones Propuestas (aqui va la tabla de pruebas desde el numero 1 hasta el 14)
+![tabla](https://github.com/user-attachments/assets/54826737-9fd9-4d75-b8f2-70be854eb674)
 
 
 4. Explicación de las Pruebas Realizadas
@@ -731,3 +732,46 @@ Se recomienda priorizar estas mejoras en las próximas versiones para garantizar
 ![25](https://github.com/user-attachments/assets/c57dc377-da6d-4b41-9cf7-dd1a96e11437)
 ![26](https://github.com/user-attachments/assets/a8025ee1-3a7a-4808-b3d7-e8d576f31379)
 
+---------------------------------------------------------------------
+# Informe de Pruebas - 28 de noviembre
+
+## 1. Introducción
+
+El presente informe documenta el proceso de pruebas de calidad (QA) realizado a la aplicación "VÁNER". Esta plataforma permite a los usuarios registrarse como empleados o empresas, publicar ofertas de trabajo y gestionar postulaciones. La principal actualización desde el último informe es la incorporación de una funcionalidad de mensajería, la cual permite a los empleados recibir notificaciones sobre el estado de sus postulaciones (aceptadas o rechazadas). Este informe incluye una descripción de las pruebas realizadas, los resultados obtenidos y recomendaciones tanto para el frontend como para el backend.
+
+### 2. Objetivo
+
+El objetivo principal de este informe es evaluar el desempeño y la funcionalidad de la aplicación, asegurando que cumple con los requisitos establecidos y proporcionando una base para futuras mejoras.
+
+### 3. Descripción General de las Pruebas
+
+Se realizaron pruebas funcionales centradas en las funcionalidades principales de la aplicación, priorizando aquellas relacionadas con el registro, creación de trabajos, postulaciones, y la nueva función de mensajería. La tabla de pruebas resume los casos ejec
+![perfil](https://github.com/user-attachments/assets/b0120981-7c4d-4e97-ab57-561749440b09)
+utados, los errores encontrados y las soluciones propuestas.
+
+![mensajeria](https://github.com/user-attachments/assets/e8a7d11c-bc81-4845-8fb6-5f1e884fad7f)
+
+### 4. Tabla de Pruebas Realizadas
+![tabla](https://github.com/user-attachments/assets/9c93c37b-aca9-400f-828b-ef0438bb076d)
+
+
+### 5. Resultados
+
+Pruebas exitosas: 5 de las 6 pruebas documentadas se completaron con resultados óptimos tras las modificaciones aplicadas en versiones anteriores.
+Errores detectados: Se identificaron y documentaron problemas en validaciones y carga de archivos.
+
+### 6. Recomendaciones
+
+-Frontend:
+Implementar validaciones dinámicas en los formularios de registro y creación de trabajos.
+Mejorar el diseño de las pantallas en modo oscuro para evitar problemas de visibilidad.
+Añadir mensajes claros cuando las búsquedas no arrojan resultados.
+
+Backend
+Revisar la lógica de aceptación/rechazo en las postulaciones para reflejar correctamente los estados.
+Configurar notificaciones en tiempo real para alertar a empleadores y postulantes sobre actualizaciones importantes.
+Validar de forma más estricta los datos enviados desde el frontend.
+
+
+7. Conclusiones
+La aplicación "VÁNER" ha avanzado significativamente en términos de funcionalidad y usabilidad. La nueva funcionalidad de mensajería se implementó de manera exitosa y proporciona un valor agregado al usuario, mejorando la comunicación entre empleados y empleadores. No obstante, se recomienda abordar las áreas señaladas en este informe para garantizar una experiencia óptima y libre de errores.
