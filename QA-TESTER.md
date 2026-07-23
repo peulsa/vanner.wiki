@@ -602,11 +602,11 @@ Recomendación técnica: Implementar validaciones más estrictas y asegurar que 
 
 El diseño de la aplicación es funcional pero necesita mejoras para ser más moderno y atractivo:
 
-* Uniformidad Visual: Se debe mantener una paleta de colores y tipografía consistente.
+ Uniformidad Visual: Se debe mantener una paleta de colores y tipografía consistente.
 
-* Feedback Visual: Añadir elementos como íconos y efectos de hover para mejorar la interacción.
+ Feedback Visual: Añadir elementos como íconos y efectos de hover para mejorar la interacción.
 
-* Accesibilidad: Implementar soporte para lectores de pantalla y opciones de contraste ajustable.
+ Accesibilidad: Implementar soporte para lectores de pantalla y opciones de contraste ajustable.
 
 * Modernización: Considerar la adopción de Material Design 3 para una apariencia actualizada.
 
