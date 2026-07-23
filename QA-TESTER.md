@@ -489,11 +489,11 @@ Recomendación: Requerir un mínimo de caracteres.
 ## 6. Criterio Crítico de la Estética del Programa (Extenso)
 El diseño de la aplicación es funcional y permite una navegación intuitiva entre las distintas vistas. Sin embargo, hay aspectos estéticos que pueden mejorarse para proporcionar una experiencia de usuario más atractiva y moderna:
 
-## Uniformidad Visual: La aplicación presenta inconsistencias en la elección de colores y tipografía que afectan la coherencia visual. Se recomienda usar una paleta de colores unificada y fuentes consistentes en todas las vistas para dar una identidad visual clara. Esto no solo mejorará la apariencia general, sino que también contribuirá a una experiencia de usuario más fluida.
+###  Uniformidad Visual: La aplicación presenta inconsistencias en la elección de colores y tipografía que afectan la coherencia visual. Se recomienda usar una paleta de colores unificada y fuentes consistentes en todas las vistas para dar una identidad visual clara. Esto no solo mejorará la apariencia general, sino que también contribuirá a una experiencia de usuario más fluida.
 
-## Feedback Visual: La falta de retroalimentación visual en los botones y campos de texto reduce la percepción de interactividad y dinamismo en la aplicación. Implementar efectos de hover, cambios de color y transiciones suaves al presionar botones mejoraría significativamente la experiencia del usuario, dando una sensación de mayor modernidad y profesionalidad.
+### Feedback Visual: La falta de retroalimentación visual en los botones y campos de texto reduce la percepción de interactividad y dinamismo en la aplicación. Implementar efectos de hover, cambios de color y transiciones suaves al presionar botones mejoraría significativamente la experiencia del usuario, dando una sensación de mayor modernidad y profesionalidad.
 
-## Distribución de los Elementos: Se observó que algunos formularios tienen una distribución que genera espacios vacíos excesivos o que hacen que la interfaz se sienta demasiado cargada. Reorganizar los elementos del layout para optimizar el uso del espacio y mejorar la distribución visual de los campos y botones es clave para la legibilidad y accesibilidad.
+### Distribución de los Elementos: Se observó que algunos formularios tienen una distribución que genera espacios vacíos excesivos o que hacen que la interfaz se sienta demasiado cargada. Reorganizar los elementos del layout para optimizar el uso del espacio y mejorar la distribución visual de los campos y botones es clave para la legibilidad y accesibilidad.
 
 Accesibilidad: Actualmente, la aplicación no presenta características de accesibilidad evidentes, como contraste de colores adecuado o opciones de ajuste de texto. Para atraer a una audiencia más amplia y cumplir con estándares de accesibilidad, se recomienda implementar características como ajuste de tamaño de fuente, soporte para lectores de pantalla y opciones de alto contraste.
 
